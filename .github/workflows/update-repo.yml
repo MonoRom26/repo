@@ -1,0 +1,37 @@
+name: Update APT Repo
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'debs/*.deb'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-packages:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dpkg-dev
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev
+
+      - name: Generate Packages and Packages.gz
+        run: |
+          dpkg-scanpackages -m ./debs > Packages
+          gzip -c9 Packages > Packages.gz
+
+      - name: Commit and push updated package lists
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add Packages Packages.gz
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Packages and Packages.gz" && git push)

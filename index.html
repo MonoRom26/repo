@@ -41,7 +41,7 @@
                 url('wallpaper.jpg') center/cover no-repeat;
         }
 
-        /* Animated Synthwave / Cyber Grid Overlay (visible if no wallpaper.jpg is uploaded) */
+        /* Animated Synthwave / Cyber Grid Overlay */
         .cyber-grid {
             position: fixed;
             inset: -50%;
@@ -151,7 +151,7 @@
         .subtitle {
             font-size: 14px;
             color: #a0a6bd;
-            margin-bottom: 28px;
+            margin-bottom: 26px;
         }
 
         /* RGB Outlined Primary Button (Add to Sileo) */
@@ -159,7 +159,7 @@
             width: 100%;
             border-radius: 15px;
             padding: 2px;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
             background: conic-gradient(
                 from var(--angle),
                 #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0040ff, #bf00ff, #ff0040
@@ -187,6 +187,32 @@
             font-size: 16px;
             font-weight: 600;
             border-radius: 13px;
+        }
+
+        /* Add to Cydia Button */
+        .btn-cydia {
+            display: block;
+            width: 100%;
+            padding: 14px 20px;
+            margin-bottom: 12px;
+            background: rgba(164, 114, 78, 0.22);
+            border: 1px solid rgba(209, 149, 104, 0.45);
+            color: #f5d8c1;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 14px;
+            transition: background 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-cydia:hover {
+            background: rgba(164, 114, 78, 0.35);
+            box-shadow: 0 0 18px rgba(209, 149, 104, 0.25);
+            transform: translateY(-1px);
+        }
+
+        .btn-cydia:active {
+            transform: scale(0.98);
         }
 
         /* Secondary Glass Button (Copy Repo URL) */
@@ -240,6 +266,8 @@
                 <a id="sileo-btn" class="btn-sileo" href="#">Add to Sileo</a>
             </div>
 
+            <a id="cydia-btn" class="btn-cydia" href="#">Add to Cydia</a>
+
             <button id="copy-btn" class="btn-copy" onclick="copyRepoUrl()">Copy Repo URL</button>
 
             <div id="repo-url-display" class="repo-url-tag"></div>
@@ -249,6 +277,7 @@
     <script>
         const repoUrl = window.location.origin + window.location.pathname;
         document.getElementById('sileo-btn').href = 'sileo://source/' + repoUrl;
+        document.getElementById('cydia-btn').href = 'cydia://url/https://saurik.com' + encodeURIComponent(repoUrl);
         document.getElementById('repo-url-display').textContent = repoUrl;
 
         function copyRepoUrl() {

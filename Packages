@@ -1,3 +1,80 @@
+Package: ai.akemi.appsyncunified
+Version: 112.0
+Architecture: iphoneos-arm
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 636
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 16.5.1)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Provides: appsync, net.angelxwind.appsyncunified
+Filename: ./debs/ai.akemi.appsyncunified_112.0_iphoneos-arm.deb
+Size: 80572
+MD5sum: 42b6297a9dec4a50bd2ce2cbdc5b5e77
+SHA1: 9f1481f04b6c27091d012f59fe9aa7ca445a3fb1
+SHA256: 2477fe6e06e60d6524319b359e96371e4417c99b135749a6d681a9f7275b239a
+Section: Tweaks
+Homepage: https://cydia.akemi.ai/
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+
+Package: apr-lib
+Version: 1.3.3-2
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 176
+Pre-Depends: dpkg (>= 1.14.25-8)
+Replaces: apr (<< 1.3.3-4)
+Filename: ./debs/apr-lib_1.3.3-2_iphoneos-arm.deb
+Size: 77530
+MD5sum: b4f4a0b2858412d4de6f55743195f21b
+SHA1: 3204dd8daf6939695916dfbff8969561f864586f
+SHA256: 2ab7642f44cd8c5efca6c7d8902b0744917f3468c478be82957b5c49c97af55e
+Section: Development
+Homepage: http://apr.apache.org/
+Description: just the /usr/lib folder from APR
+Name: APR (/usr/lib)
+
+Package: com.bigboss.aptbackup
+Version: 1.1-9
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 43
+Depends: apt
+Filename: ./debs/com.bigboss.aptbackup_1.1-9_iphoneos-arm.deb
+Size: 25216
+MD5sum: 395bdc67fa2490c88fe69fc6f537111a
+SHA1: cee458d61887374dfd59dfa621583d0004f8a45b
+SHA256: 70be16198f91a4664158e5ccbd280edb7d5b9cd8a8c707dec5c959427d124dd7
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/AptBackup.php
+Description: Backup/restore Cydia items to iTunes
+Author: Chris Featherstone <featherstone.chris@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/AptBackupDp.php
+Dev: chrisfeatherstone
+Icon: file:///Applications/AptBackup.app/icon.png
+Name: AptBackup
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.codethemed.ios8theme2833
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: ZodTTD <zodttd@zodttd.com>
+Depends: winterboard, com.codethemed.iconbundles
+Filename: ./debs/com.codethemed.ios8theme2833_1.1_iphoneos-arm.deb
+Size: 532628
+MD5sum: 5e63e9b926bb32a25fefaa56af410204
+SHA1: 722fefca2629631590079dbcfdd4351ca570b7b9
+SHA256: 8aee2c977276c0ea98a75d5168bda6e0a538f6b531b8c22dd5688f90cf12865c
+Section: Themes (SpringBoard)
+Homepage: http://www.codethemed.com
+Description: iOS 8 Winterboard theme by Explo1t. All new iOS 8 with some great features added to the homescreen, More app icons to be added in future updates!
+Author: Explo1t <support@codethemed.com>
+Depiction: http://cydia.zodttd.com/repo/cydia/debs20/codethemed/depiction.php?id=com.codethemed.ios8theme2833
+Name: iOS 8 Theme
+Sponsor: CodeThemed <http://www.codethemed.com/>
+
 Package: com.dev.assistiveneonrgb
 Version: 1.1.0
 Architecture: iphoneos-arm64
@@ -30,6 +107,148 @@ Description: Animated RGB neon full-frame border around AssistiveTouch & menu wi
 Author: Developer
 Name: AssistiveNeonRGB
 
+Package: com.dylanlaws.locktoggle
+Version: 1.5
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 364
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.dylanlaws.locktoggle_1.5_iphoneos-arm.deb
+Size: 298068
+MD5sum: afd126351a934b54338a1c4ada2c9e70
+SHA1: 167407f82d26531602ef8a57cc08beae91a8336e
+SHA256: ec52d5e16f016b4007db2d1aaee97224b4756906372ed8e48a18b4e411d0f6d4
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=locktoggleDp
+Description: Quick and easy toggles on lockscreen
+Tag: purpose::extension, role::enduser
+Author: Haifisch <laws.ra1n@me.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=locktoggleDp
+Dev: dylanlaws
+Name: LockToggle
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.hackyouriphone.cylinder
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: HackYouriPhone <repo@hackyouriphone.org>
+Depends: firmware (>= 3.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/com.hackyouriphone.cylinder_1.1_iphoneos-arm.deb
+Size: 506690
+MD5sum: dbc12ea8df2c16fa7be846c1c6a1a8e4
+SHA1: df03c06fbcea9449f925ecc0bc4e606d627cff3e
+SHA256: 7fc55c1816c198a061c7dc825f487bec0a025c4e08c558f39b5d7019f0ac6407
+Section: HYI - Tweaks
+Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
+Description: Make your icons dance
+Author: Reed Weichler <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
+Name: Cylinder
+Sileodepiction: https://depiction.hackyouriphone.org/sileoDepiction.php?filename=cylinder
+
+Package: com.hackyouriphone.iconrepo
+Version: 8.0.4
+Architecture: iphoneos-arm
+Essential: yes
+Maintainer: iDevid <repo@hackyouriphone.org>
+Filename: ./debs/com.hackyouriphone.iconrepo_8.0.4_iphoneos-arm.deb
+Size: 164084
+MD5sum: 1dcd4fc6b2b5cdf4289b4cb3325c4a76
+SHA1: 547151940b7214dd48114aed056e8ee41d826568
+SHA256: a242873e23c7f57f3a0ae8398fa323ad55c43cd81bcb83c414d6a7cd12e487d8
+Section: HYI
+Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=IconRepo
+Description: Officials HYI Repo Icons
+Author: HackYouriPhone <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=IconRepo
+Name: HYI Repo Icons
+
+Package: com.hackyouriphone.ifile
+Version: 2.2.0-1
+Architecture: iphoneos-arm
+Maintainer: iLeoLion <repo@hackyouriphone.org>
+Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds
+Filename: ./debs/com.hackyouriphone.ifile_2.2.0-1_iphoneos-arm.deb
+Size: 9835270
+MD5sum: 7e45914e0f0bac321f83ae6980719450
+SHA1: cbf83f7626dcf4584061c5857e1947de4774c355
+SHA256: dab7ea601295690da90d22f37b687d499b578c419788fa59b52aa2b31703dc8e
+Section: HYI - Tweaks
+Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=ifile
+Description: A File Manager and Viewer. iFile is a file manager runnning under user root. It allows fast navigation through the iPhone file system. It allows direct viewing of files of various types, e.g. movies, sound, text, HTML, Microsoft types, PDF, ZIP. For PDF files direct jumping to pages is possible. ZIP packing and unpacking is also supported. Files can be sent as email attachments. Text files and property lists can be edited. Folders and files can be bookmarked. In addition, files can be uploaded and downloaded from iFile's built-in web server.
+Author: Carsten Heinelt <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=ifile
+Name: iFile
+
+Package: com.hackyouriphone.livelyicons
+Version: 1.1-1
+Architecture: iphoneos-arm
+Maintainer: iDevid <repo@hackyouriphone.org>
+Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2)
+Filename: ./debs/com.hackyouriphone.livelyicons_1.1-1_iphoneos-arm.deb
+Size: 34910
+MD5sum: a0ef448bf07370fc97b984beec899e3e
+SHA1: bb711f15a4f183a7279b945d454b9998d75968f3
+SHA256: c2fdad635ba68731ad052af5b2ce59ea9f3712eb045b0af5cb67ba74f7f8848e
+Section: HYI - Tweaks
+Description: Animates icons when launching apps
+Author: FilippoBiga <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=livelyicons
+Name: LivelyIcons
+
+Package: com.hackyouriphone.localiapstore13
+Version: 0.0.2
+Architecture: iphoneos-arm
+Maintainer: HackYouriPhone <repo@hackyouriphone.org>
+Depends: mobilesubstrate
+Filename: ./debs/com.hackyouriphone.localiapstore13_0.0.2_iphoneos-arm.deb
+Size: 4388
+MD5sum: 0cd1fcbb90c6be9bb71da06b6d9cd2aa
+SHA1: 93d80d73f72b2171f9d5aca5ca25393c3d8d0b9e
+SHA256: 4f95915878b8998fca539002022ba457209bfa49b839f11367fef677bdf4d4e5
+Section: HYI - Tweaks
+Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=localiapstore13
+Description: Free In-App Purchases include app IOS 13 bypass Lock iCloud (bypass verify Passcode, Touch ID or Face ID). No options to configure!
+Author: pxcex <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=localiapstore13
+Name: LocalIAPStore13
+Sileodepiction: https://depiction.hackyouriphone.org/sileoDepiction.php?filename=localiapstore13
+
+Package: com.hackyouriphone.springtomize2
+Version: 1.4.5-1
+Architecture: iphoneos-arm
+Maintainer: iLeoLion <repo@hackyouriphone.org>
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader, com.filippobiga.springtomize2-icons, com.filippobiga.springtomize2-localizations
+Conflicts: com.filippobiga.springtomize
+Filename: ./debs/com.hackyouriphone.springtomize2_1.4.5-1_iphoneos-arm.deb
+Size: 255508
+MD5sum: 39f24637f833a1b9110959855d8ec404
+SHA1: 706635f4f049b10919baeb9af1cb8faa1e7972b9
+SHA256: 27eddf26be424a2c56175a7cc11fe029cde1d06354668cfc91e9a9a9645f30e0
+Section: HYI - Tweaks
+Description: SpringBoard, the way you want it. All over again.
+Author: FilippoBiga <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=springtomize2
+Name: Springtomize 2 - iOS 5 & 6
+
+Package: com.hackyouriphone.zephyr
+Version: 1.6.4-1
+Architecture: iphoneos-arm
+Maintainer: iDevid <repo@hackyouriphone.org>
+Pre-Depends: firmware (>= 5.0)
+Depends: mobilesubstrate, preferenceloader, applist, com.rpetrich.layersnapshotter
+Conflicts: com.dapetcu21.multicleaner (<= 2.9.4), com.xsellize.multicleaner, com.xsellize.zephyr
+Filename: ./debs/com.hackyouriphone.zephyr_1.6.4-1_iphoneos-arm.deb
+Size: 44638
+MD5sum: 4b165e2af3f8bfe8aeb8545af1263229
+SHA1: ff2f6f8ac46fdd34b65d4db8818165e16993cc3a
+SHA256: a0200f1726b1d9f7c5d2e9ed8259440af6e8247b16063d46eee8969f133b44b4
+Section: HYI - Tweaks
+Description: Awesome swipe multitasking and gestures!
+Author: chpwn <repo@hackyouriphone.org>
+Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=zephyr
+Name: Zephyr
+
 Package: com.isecpartners.nabla.sslkillswitch
 Version: 0.6-1
 Architecture: iphoneos-arm
@@ -45,6 +264,39 @@ Section: Tweaks
 Description: Blackbox tool to disable SSL certificate validation - including certificate pinning - within iOS Apps.
 Author: Alban Diquet <alban@isecpartners.com>
 Name: iOS SSL Kill Switch
+
+Package: com.isecpartners.nabla.sslkillswitch
+Version: 0.6-1
+Architecture: iphoneos-arm
+Maintainer: Alban Diquet <alban@isecpartners.com>
+Installed-Size: 76
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.isecpartners.nabla.sslkillswitch_0.6-1_iphoneos-arm.deb
+Size: 7370
+MD5sum: 9f0c266a41661783b58e9a1077fc5263
+SHA1: e1a1a639b70dd78da5fb9bd2ef48147871a3599c
+SHA256: 1394d5d6bf0343f35c3191d2eff97bca399e9841286c09b265d76b58513040e7
+Section: Tweaks
+Description: Blackbox tool to disable SSL certificate validation - including certificate pinning - within iOS Apps.
+Author: Alban Diquet <alban@isecpartners.com>
+Name: iOS SSL Kill Switch
+
+Package: com.ixmoe.1pwn.veteris
+Version: 2.1.0
+Architecture: iphoneos-arm
+Maintainer: Electimon <electimon@gmail.com>
+Depends: firmware (>= 5.0), appsync, moe.yzu.veterishelper
+Filename: ./debs/com.ixmoe.1pwn.veteris_2.1.0_iphoneos-arm.deb
+Size: 1953886
+MD5sum: 32df2ac39d63d6a4b26f061d8b4e02a4
+SHA1: 21d676dac1b23c436b5499f810b565ed9667493d
+SHA256: 3a818c521df7d9d55ad0a16e27cf4bf0d62d7ee7b8d0de93ef0541ebe179f1c4
+Section: Utilities
+Homepage: http://1pwn.ixmoe.com/
+Description: A Client for the Veteris Server.
+Author: Electimon <electimon@gmail.com>
+Icon: file:///Applications/Veteris.app/AppIcon57x57@2x.png
+Name: Veteris
 
 Package: com.lukezgd.kDFUBundles
 Version: 1.0.1
@@ -76,6 +328,137 @@ Section: Tweaks
 Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 14.3.
 Author: Rom
 Name: RadialRingLegacy
+
+Package: com.officialscheduler.mterminal
+Version: 1.4-5
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 325
+Depends: firmware (>= 4.0), system-cmds
+Filename: ./debs/com.officialscheduler.mterminal_1.4-5_iphoneos-arm.deb
+Size: 128724
+MD5sum: 7d1cd420df503209249d8f9f146b06bc
+SHA1: a510e3f1d2781c38d9d834f5f46f76c0da8f9748
+SHA256: 88e83ed8f4700d2b3d9adacf4f03f517f330e44517fcd4f03d291f721cda5c1d
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mterminalDp
+Description: A MobileTerminal fork
+Tag: purpose::uikit, compatible::ios7, compatible::ios8, compatible::ios9
+Author: lordscotland <admin@officialscheduler.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=mterminalDp
+Dev: officialscheduler
+Icon: file:///Applications/MTerminal.app/Icon.png
+Name: MTerminal
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.phoenix.sbsflashtoggle
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 88
+Depends: springflash, sbsettings, gsc.camera-flash
+Filename: ./debs/com.phoenix.sbsflashtoggle_1.0_iphoneos-arm.deb
+Size: 43118
+MD5sum: 8fbdc25edf31f3c10d1e995909583657
+SHA1: 006567a4673d6f16f44699c25f28dfefafbaff60
+SHA256: 8d61082c4d99d5acf2e6f36c5f4b1e5b86d05ad0b89d017120d1f7fd2047f681
+Section: SBSettings Addons
+Homepage: http://phoenix-dev.com/
+Description: SBSettings based LED flashlight for iPhone 4.
+Tag: purpose::extension
+Author: phoenix3200 <phoenix3200.dev@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=sbsflashtoggleDp
+Dev: phoenix
+Name: Springflash SBSettings Toggle
+
+Package: com.slugrail.ipainstaller
+Version: 3.23
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 1614
+Depends: firmware (>= 5.0), com.autopear.installipa (>= 3.4)
+Filename: ./debs/com.slugrail.ipainstaller_3.23_iphoneos-arm.deb
+Size: 1520696
+MD5sum: bd0c3403017e5bd167b2f85829d69597
+SHA1: 377565be5ce474f58951fac12dc9d2479c221e90
+SHA256: e2ebcf3f8864b8e6fa85c50b42b7cd7a9831cb577b90cd31cdf4cb7697aa5ebf
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ipainstallerDp
+Description: Install IPA files directly from device
+Tag: purpose::uikit, role::enduser
+Author: slugrail <support@hshersy.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ipainstallerDp
+Dev: slugrail
+Icon: file:///Applications/IPA_Installer.app/Icon.png
+Name: IPA Installer
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: com.udevs.debhoarder
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: udevs
+Installed-Size: 200
+Depends: mobilesubstrate, com.opa334.libundirect (>= 1.1.1)
+Filename: ./debs/com.udevs.debhoarder_1.0.2_iphoneos-arm.deb
+Size: 13612
+MD5sum: 49f058811fd34a97b97c72a8859f75a6
+SHA1: 4d9bda6521f1289788cd657f98bf7abde8cd1e2c
+SHA256: bca90b0179601a5ae6bc6345ab908d7252f7d893fd25879c9eeaa20d03e4b664
+Section: Tweaks
+Description: Backup deb file for Cydia, Zebra, Installer, and Sileo
+Author: udevs
+Depiction: https://udevsharold.github.io/repo/depictions/?p=com.udevs.debhoarder
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.debhoarder/icon/icon.png
+Name: DebHoarder
+
+Package: com.yourepo.yemnob-kh.ios6xfontskhmer
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: YemNob <yemnob44@gmail.com>
+Depends: firmware (>= 6.0), firmware (>= 6.1.2), mobilesubstrate
+Filename: ./debs/com.yourepo.yemnob-kh.ios6xfontskhmer_1.0.2_iphoneos-arm.deb
+Size: 1110116
+MD5sum: ab861cffec77644adb331b12194e1687
+SHA1: c1ba688a40f692269b8816ea043a37ba7d415d53
+SHA256: 55f65baaa18d2892b36f5b611e799e728ea0d66b86035e36887efb4eeac109ec
+Section: Fonts
+Description: Khmer fonts for iOS 6.x iPhone .......…….….................
+Author: Bovor <yemnob44@gmail.com>
+Name: IOS 6.x Fonts Khmer
+
+Package: com.yourepo.yemnob-kh.ios6xkhmerkeyboard5rows
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: YemNob <yemnob44@gmail.com>
+Depends: firmware (>= 6.0), firmware (>= 6.1.2), mobilesubstrate
+Filename: ./debs/com.yourepo.yemnob-kh.ios6xkhmerkeyboard5rows_1.0.2_iphoneos-arm.deb
+Size: 12900
+MD5sum: af2a94c4047f5d278e7f9905d83ae5ff
+SHA1: b2c22ec8df7bd71aef90b0b46d309eb0c10bb189
+SHA256: 6fa74b222b8eb510f3834157a40d4d754ed15ea05f3819148f652977cff0879e
+Section: KhmerKeyboard
+Description: Khmer keyboard for iOS 6.x Khmer Keyboard 5Rows .....................
+Author: 4KhmeriPhone <yemnob44@gmail.com>
+Name: iOS 6.x Khmer Keyboard 5Rows
+
+Package: coreutils
+Version: 8.12-13
+Architecture: iphoneos-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 8636
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: bash, coreutils-bin (>= 7.4-5), profile.d
+Replaces: netatalk (<= 2.0.3-6)
+Provides: md5sum, sha1sum
+Filename: ./debs/coreutils_8.12-13_iphoneos-arm.deb
+Size: 3581692
+MD5sum: 787ef2415e8b2dc56a33511536c74ebb
+SHA1: b048ba09102877417d8d8b03c14a4337f5df3bd6
+SHA256: 2a6ce46277d35d8adc008e7a0c72a6419eff552e195fe03827ca8f1057f0b220
+Section: Utilities
+Homepage: http://www.gnu.org/software/coreutils/
+Description: core set of Unix shell utilities from GNU
+Name: Core Utilities
 
 Package: kloader
 Version: 1.0
@@ -145,4 +528,79 @@ Description: easy way to get into kDFU mode
 Author: tihmstar
 Dev: tihmstar
 Name: kDFUApp
+
+Package: ru.danpashin.twackup
+Version: 2.0.0
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 5023
+Depends: firmware (>= 3.0)
+Filename: ./debs/ru.danpashin.twackup_2.0.0_iphoneos-arm.deb
+Size: 2253856
+MD5sum: 46ee036dfe50312d8281d0520fa43712
+SHA1: ac0e69d97e83b1d8e3b0b98ab658bf03d031ea53
+SHA256: 39f84c362b89612e54083917773de5c83b6b8fe4f482be9cd003d009cd6d3424
+Section: Utilities
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=twackupDp
+Description: Safe and fast iOS CLI utility for rebuilding DEBs and backing up packages
+Tag: purpose::console
+Author: DanP <danypashin@yandex.ru>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=twackupDp
+Dev: daniilpashin
+Name: Twackup (CLI)
+Sponsor: thebigboss.org <http://thebigboss.org>
+
+Package: uk.invoxiplaygames.checkmatestore
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Installed-Size: 164
+Depends: mobilesubstrate, firmware (>= 2.0)
+Filename: ./debs/uk.invoxiplaygames.checkmatestore_1.2_iphoneos-arm.deb
+Size: 9128
+MD5sum: 487b60cc615d57337a887176447dda7f
+SHA1: dbdfe27faa2b141071ca781405c608bfcc2649ea
+SHA256: b1efb2f35beb838443b0624d899a638974bc5c07fd64ac3d2325318a0b86540b
+Section: Tweaks
+Description: Disable capability limits in the App Store.
+Author: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Depiction: http://cydia.invoxiplaygames.uk/dp/checkmatestore.php
+Name: Checkmate, Store!
+
+Package: uk.invoxiplaygames.googlesigninfix
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: InvoxiPlayGames
+Installed-Size: 52
+Depends: mobilesubstrate, firmware (>= 6.0)
+Filename: ./debs/uk.invoxiplaygames.googlesigninfix_1.0.1_iphoneos-arm.deb
+Size: 4292
+MD5sum: 31fd73ce3f21dafd03a65dde070362fa
+SHA1: ffa602280d6840cc9c45991bfe32ade2978049e0
+SHA256: 0c89f783992388c7c82358f9f2d2a182434723a7e58a270fdb31a7fa20e15f0d
+Section: Tweaks
+Description: Fixes Google-owned app login on iOS 6.
+Author: InvoxiPlayGames
+Depiction: http://cydia.invoxiplaygames.uk/dp/gsigninfix.php
+Name: GSignInFix
+
+Package: uk.invoxiplaygames.tubefixer
+Version: 2.0-194+debug
+Architecture: iphoneos-arm
+Maintainer: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Installed-Size: 156
+Pre-Depends: dpkg (>= 1.13.25-5)
+Depends: mobilesubstrate, firmware (>= 3.0), preferenceloader
+Filename: ./debs/uk.invoxiplaygames.tubefixer_2.0-194+debug_iphoneos-arm.deb
+Size: 44182
+MD5sum: a5c9d92e774c0dccd0ea6659aa3d495c
+SHA1: 509712c13adc3e4f6f7996399366488d00de46a3
+SHA256: 49190e6f5c09eb37f43032fbc98f15f1e8e80bffa99219131eaf8859f91d7093
+Section: Tweaks
+Homepage: http://tubefixer.ovh/
+Description: Package to fix YouTube on iOS 3-5
+Author: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Depiction: http://cydia.invoxiplaygames.uk/dp/tubefixer.php
+Icon: file:///Library/Application%20Support/uk.invoxiplaygames.tubefixer/tubefixericon.png
+Name: TubeFixer for iOS
 

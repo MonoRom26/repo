@@ -1,0 +1,48 @@
+Package: com.dev.assistiveneonrgb
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Developer
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/AssistiveNeonRGB-Rootless-iOS15-16.deb
+Size: 13708
+MD5sum: 5bf7f0b1f91f3bf43df2fb51250d3089
+SHA1: aaf2d583aa4d3f28525c48b79b76ec5d82d07a94
+SHA256: e1bc44dd5f95a0f2fd8c04defbb96672b31690ef4399789298c384c4cf990d9a
+Section: Tweaks
+Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
+Author: Developer
+Name: AssistiveNeonRGB
+
+Package: com.dev.assistiveneonrgb
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: Developer
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/AssistiveNeonRGB-Rootful-iOS14.deb
+Size: 13614
+MD5sum: 39dd74ac86243aaba3694786a7c20190
+SHA1: 0f910cd5597537fddf4c5502ea48710dde2ad05f
+SHA256: da24c9bd3fa52cf88c6eb1aa4748e22aa0a3c06eaab0dc1066c422fee7742826
+Section: Tweaks
+Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
+Author: Developer
+Name: AssistiveNeonRGB
+
+Package: com.monorom.radialringlegacy
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 188
+Depends: mobilesubstrate | substitute, firmware (>= 6.0), firmware (<= 14.3)
+Filename: ./debs/com.monorom.radialringlegacy_1.0.0_iphoneos-arm.deb
+Size: 35108
+MD5sum: b201599e6b9723c15bc0b22bb870a30f
+SHA1: 6a885efd29867cfae342980772dc73727851dd03
+SHA256: 5e0b1c19a4e053acbb12af140228f89dd13af9b988c6f6192ff77105c1793212
+Section: Tweaks
+Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 14.3.
+Author: Rom
+Name: RadialRingLegacy
+

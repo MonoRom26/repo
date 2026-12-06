@@ -604,3 +604,20 @@ Depiction: http://cydia.invoxiplaygames.uk/dp/tubefixer.php
 Icon: file:///Library/Application%20Support/uk.invoxiplaygames.tubefixer/tubefixericon.png
 Name: TubeFixer for iOS
 
+Package: uk.invoxiplaygames.youtube
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: InvoxiPlayGames <webmaster@invoxiplaygames.uk>
+Depends: firmware (>= 6.0), firmware (<= 7.0)
+Conflicts: com.tekwik.youtube
+Filename: ./debs/uk.invoxiplaygames.youtube_1.0_iphoneos-arm.deb
+Size: 315112
+MD5sum: 3346e7b6fbe06f61e97896b622f93c73
+SHA1: de32033b48d9d0e75eda1b7a0788fcc17bc029fc
+SHA256: 4967a131e42984d2a74064f953d5d114a33de25aa015c19c3b8bffb684ce2fe6
+Section: Entertainment
+Description: Returns the classic YouTube app to iOS 6.
+Author: InvoxiPlayGames
+Depiction: http://cydia.invoxiplaygames.uk/dp/youtube.php
+Name: Classic YouTube App
+

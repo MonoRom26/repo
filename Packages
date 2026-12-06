@@ -528,6 +528,22 @@ Homepage: https://www.openjailbreak.org/projects/libcrippy-1-0
 Author: Drew Alden, Ethan Laur, Joshua Lee Tucker, L0 Ki, Patroklos Argyroudis
 Name: libpartialzip-1.0.0
 
+Package: moe.yzu.veterishelper
+Version: 1.0.0-53+debug
+Architecture: iphoneos-arm
+Maintainer: Stella Diaz (electimon)
+Installed-Size: 124
+Depends: mobilesubstrate
+Filename: ./debs/moe.yzu.veterishelper_1.0.0-53+debug_iphoneos-arm.deb
+Size: 10270
+MD5sum: dab0eb6e1c7695783f7df7f5df745650
+SHA1: 23202f928de8addc74adf0a2a574e6492122bbb9
+SHA256: 85c9c406d02d14bfb4e374f983ec51d2e7b18112d245086d00e1244141073445
+Section: Tweaks
+Description: An awesome MobileSubstrate tweak!
+Author: Stella Diaz (electimon
+Name: Veteris Helper
+
 Package: org.tihmstar.kDFUApp
 Version: 1.0.3
 Architecture: iphoneos-arm

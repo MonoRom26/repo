@@ -53,29 +53,39 @@
             max-width: 420px;
             border-radius: 28px;
             padding: 3px;
+            animation: cardGlow 6s linear infinite;
+        }
+
+        /* RGB frame only: the middle is cut out so the fluid shows through the card */
+        .rgb-card-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: 28px;
+            padding: 3px;
             background: conic-gradient(
                 from var(--angle),
                 #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0040ff, #bf00ff, #ff0040
             );
             animation: spinRGB 4s linear infinite;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+            -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+            -webkit-mask-composite: xor;
+            mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+            pointer-events: none;
         }
 
-        .rgb-card-wrapper::before {
-            content: "";
-            position: absolute;
-            inset: -4px;
-            z-index: -1;
-            border-radius: 32px;
-            background: inherit;
-            filter: blur(22px);
-            opacity: 0.75;
+        @keyframes cardGlow {
+            0%   { box-shadow: 0 0 22px rgba(255, 0, 64, 0.65); }
+            17%  { box-shadow: 0 0 22px rgba(255, 255, 0, 0.65); }
+            34%  { box-shadow: 0 0 22px rgba(0, 255, 64, 0.65); }
+            50%  { box-shadow: 0 0 22px rgba(0, 255, 255, 0.65); }
+            67%  { box-shadow: 0 0 22px rgba(0, 64, 255, 0.65); }
+            84%  { box-shadow: 0 0 22px rgba(191, 0, 255, 0.65); }
+            100% { box-shadow: 0 0 22px rgba(255, 0, 64, 0.65); }
         }
 
         .glass-card {
-            background: rgba(16, 17, 26, 0.85);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
+            background: transparent;
             border-radius: 25px;
             padding: 32px 24px;
             text-align: center;
@@ -118,7 +128,7 @@
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
-            animation: titleSweep 0.9s ease-in-out infinite alternate;
+            animation: titleSweep 5s ease-in-out infinite alternate;
             filter: drop-shadow(0 0 6px rgba(0, 240, 255, 0.55)) drop-shadow(0 0 14px rgba(255, 0, 200, 0.35));
         }
 
@@ -341,6 +351,11 @@
 
         @media (prefers-reduced-motion: reduce) {
             #fluid { opacity: 0.5; }
+        }
+
+        /* card is see-through now, so keep small text readable over the fluid */
+        .subtitle, .repo-url-tag, .packages-header, .pkg-title, .pkg-meta, .pkg-desc, .pkg-status {
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 10px rgba(0, 0, 0, 0.7);
         }
     </style>
 </head>

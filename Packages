@@ -140,7 +140,7 @@ SHA1: df03c06fbcea9449f925ecc0bc4e606d627cff3e
 SHA256: 7fc55c1816c198a061c7dc825f487bec0a025c4e08c558f39b5d7019f0ac6407
 Section: HYI - Tweaks
 Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
-Description: Make your icons dance
+Description: Make your icons dance effect
 Author: Reed Weichler <repo@hackyouriphone.org>
 Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
 Name: Cylinder

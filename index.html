@@ -22,16 +22,16 @@
             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             min-height: 100vh;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: center;
+            justify-content: flex-start;
             background-color: #07070d;
             color: #ffffff;
-            overflow: hidden;
-            padding: 20px;
+            overflow-x: hidden;
+            padding: 40px 20px 60px;
             position: relative;
         }
 
-        /* Built-in Cyberpunk Neon Grid Wallpaper + Custom wallpaper.jpg Support */
         .wallpaper {
             position: fixed;
             inset: 0;
@@ -41,7 +41,6 @@
                 url('wallpaper.jpg') center/cover no-repeat;
         }
 
-        /* Animated Synthwave / Cyber Grid Overlay */
         .cyber-grid {
             position: fixed;
             inset: -50%;
@@ -75,12 +74,11 @@
             100% { --angle: 360deg; }
         }
 
-        /* Main Card Wrapper for RGB Border & Outer Glow */
         .rgb-card-wrapper {
             position: relative;
             z-index: 1;
             width: 100%;
-            max-width: 390px;
+            max-width: 420px;
             border-radius: 28px;
             padding: 3px;
             background: conic-gradient(
@@ -91,7 +89,6 @@
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
         }
 
-        /* Blurred Outer RGB Halo */
         .rgb-card-wrapper::before {
             content: "";
             position: absolute;
@@ -103,26 +100,24 @@
             opacity: 0.75;
         }
 
-        /* Frosted Dark Glass Card */
         .glass-card {
-            background: rgba(16, 17, 26, 0.82);
+            background: rgba(16, 17, 26, 0.85);
             backdrop-filter: blur(24px);
             -webkit-backdrop-filter: blur(24px);
             border-radius: 25px;
-            padding: 36px 28px;
+            padding: 32px 24px;
             text-align: center;
             display: flex;
             flex-direction: column;
             align-items: center;
         }
 
-        /* Icon with subtle RGB ring */
         .icon-box {
             width: 82px;
             height: 82px;
             border-radius: 20px;
             padding: 2px;
-            margin-bottom: 18px;
+            margin-bottom: 16px;
             background: conic-gradient(
                 from var(--angle),
                 #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0040ff, #bf00ff, #ff0040
@@ -145,16 +140,14 @@
             font-weight: 700;
             letter-spacing: -0.4px;
             margin-bottom: 6px;
-            color: #ffffff;
         }
 
         .subtitle {
             font-size: 14px;
             color: #a0a6bd;
-            margin-bottom: 26px;
+            margin-bottom: 24px;
         }
 
-        /* RGB Outlined Primary Button (Add to Sileo) */
         .rgb-btn-wrapper {
             width: 100%;
             border-radius: 15px;
@@ -173,10 +166,6 @@
             box-shadow: 0 0 20px rgba(0, 255, 255, 0.35);
         }
 
-        .rgb-btn-wrapper:active {
-            transform: scale(0.98);
-        }
-
         .btn-sileo {
             display: block;
             width: 100%;
@@ -189,7 +178,6 @@
             border-radius: 13px;
         }
 
-        /* Add to Cydia Button */
         .btn-cydia {
             display: block;
             width: 100%;
@@ -202,20 +190,14 @@
             font-size: 16px;
             font-weight: 600;
             border-radius: 14px;
-            transition: background 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+            transition: background 0.2s ease, transform 0.18s ease;
         }
 
         .btn-cydia:hover {
             background: rgba(164, 114, 78, 0.35);
-            box-shadow: 0 0 18px rgba(209, 149, 104, 0.25);
             transform: translateY(-1px);
         }
 
-        .btn-cydia:active {
-            transform: scale(0.98);
-        }
-
-        /* Secondary Glass Button (Copy Repo URL) */
         .btn-copy {
             width: 100%;
             padding: 14px 20px;
@@ -226,23 +208,114 @@
             font-weight: 600;
             border-radius: 14px;
             cursor: pointer;
-            transition: background 0.2s ease, transform 0.18s ease;
+            transition: background 0.2s ease;
         }
 
         .btn-copy:hover {
             background: rgba(255, 255, 255, 0.14);
-            transform: translateY(-1px);
-        }
-
-        .btn-copy:active {
-            transform: scale(0.98);
         }
 
         .repo-url-tag {
-            margin-top: 20px;
+            margin-top: 16px;
             font-size: 12px;
             color: #798099;
             word-break: break-all;
+        }
+
+        .packages-section {
+            width: 100%;
+            margin-top: 26px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+        }
+
+        .packages-header {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #8f96b2;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .pkg-badge {
+            background: rgba(0, 229, 255, 0.15);
+            color: #00e5ff;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 11px;
+        }
+
+        .pkg-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 16px;
+            padding: 14px 16px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .pkg-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .pkg-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 3px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .pkg-meta {
+            font-size: 12px;
+            color: #00e5ff;
+            margin-bottom: 4px;
+        }
+
+        .pkg-desc {
+            font-size: 12px;
+            color: #a0a6bd;
+            line-height: 1.35;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .btn-dl {
+            flex-shrink: 0;
+            padding: 9px 14px;
+            background: linear-gradient(135deg, #00d2ff 0%, #7b2cbf 100%);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 10px;
+            white-space: nowrap;
+            transition: opacity 0.2s ease, transform 0.15s ease;
+        }
+
+        .btn-dl:hover {
+            opacity: 0.9;
+            transform: scale(1.03);
+        }
+
+        .pkg-status {
+            text-align: center;
+            font-size: 13px;
+            color: #798099;
+            padding: 12px 0;
         }
     </style>
 </head>
@@ -271,17 +344,29 @@
             <button id="copy-btn" class="btn-copy" onclick="copyRepoUrl()">Copy Repo URL</button>
 
             <div id="repo-url-display" class="repo-url-tag"></div>
+
+            <div class="packages-section">
+                <div class="packages-header">
+                    <span>Available Tweaks (.deb)</span>
+                    <span id="pkg-count" class="pkg-badge">0</span>
+                </div>
+                <div id="pkg-list">
+                    <div class="pkg-status">Loading packages...</div>
+                </div>
+            </div>
         </div>
     </div>
 
     <script>
-        const repoUrl = window.location.origin + window.location.pathname;
-        document.getElementById('sileo-btn').href = 'sileo://source/' + repoUrl;
-        document.getElementById('cydia-btn').href = 'cydia://url/https://saurik.com' + encodeURIComponent(repoUrl);
-        document.getElementById('repo-url-display').textContent = repoUrl;
+        const baseUrl = window.location.origin + window.location.pathname.replace(/index\.html$/, '');
+        const cleanRepoUrl = baseUrl.endsWith('/') ? baseUrl : baseUrl + '/';
+
+        document.getElementById('sileo-btn').href = 'sileo://source/' + cleanRepoUrl;
+        document.getElementById('cydia-btn').href = 'cydia://url/https://cydia.saurik.com/api/share#?source=' + encodeURIComponent(cleanRepoUrl);
+        document.getElementById('repo-url-display').textContent = cleanRepoUrl;
 
         function copyRepoUrl() {
-            navigator.clipboard.writeText(repoUrl).then(() => {
+            navigator.clipboard.writeText(cleanRepoUrl).then(() => {
                 const btn = document.getElementById('copy-btn');
                 const originalText = btn.textContent;
                 btn.textContent = 'Copied!';
@@ -294,6 +379,71 @@
                 }, 2000);
             });
         }
+
+        function formatBytes(bytes) {
+            if (!bytes || isNaN(bytes)) return '';
+            const kb = bytes / 1024;
+            return kb > 1024 ? (kb / 1024).toFixed(1) + ' MB' : Math.round(kb) + ' KB';
+        }
+
+        async function loadPackages() {
+            const listEl = document.getElementById('pkg-list');
+            const countEl = document.getElementById('pkg-count');
+            try {
+                const response = await fetch('Packages?t=' + Date.now());
+                if (!response.ok) throw new Error('Packages file not found');
+                const text = await response.text();
+                const blocks = text.trim().split(/\n\s*\n/);
+                const packages = [];
+
+                for (const block of blocks) {
+                    if (!block.trim()) continue;
+                    const pkg = {};
+                    block.split('\n').forEach(line => {
+                        const match = line.match(/^([A-Za-z0-9-]+):\s*(.*)$/);
+                        if (match) {
+                            pkg[match[1]] = match[2].trim();
+                        }
+                    });
+                    if (pkg.Filename) {
+                        packages.push(pkg);
+                    }
+                }
+
+                countEl.textContent = packages.length;
+
+                if (packages.length === 0) {
+                    listEl.innerHTML = '<div class="pkg-status">No .deb files uploaded yet.</div>';
+                    return;
+                }
+
+                listEl.innerHTML = packages.map(pkg => {
+                    const name = pkg.Name || pkg.Package || 'Unknown Tweak';
+                    const version = pkg.Version ? 'v' + pkg.Version : '';
+                    const size = formatBytes(pkg.Size);
+                    const meta = [version, pkg.Architecture, size].filter(Boolean).join(' • ');
+                    const desc = pkg.Description || 'No description provided.';
+                    const cleanPath = pkg.Filename.replace(/^\.\//, '');
+                    const downloadUrl = cleanRepoUrl + cleanPath;
+                    const fileName = cleanPath.split('/').pop();
+
+                    return `
+                        <div class="pkg-item">
+                            <div class="pkg-info">
+                                <div class="pkg-title">${name}</div>
+                                <div class="pkg-meta">${meta}</div>
+                                <div class="pkg-desc">${desc}</div>
+                            </div>
+                            <a class="btn-dl" href="${downloadUrl}" download="${fileName}">Download</a>
+                        </div>
+                    `;
+                }).join('');
+            } catch (err) {
+                listEl.innerHTML = '<div class="pkg-status">Could not load package list.</div>';
+            }
+        }
+
+        loadPackages();
     </script>
 
 </body>

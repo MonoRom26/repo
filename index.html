@@ -160,9 +160,36 @@
             transition: transform 0.18s ease, box-shadow 0.18s ease;
         }
 
-        .rgb-btn-wrapper:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.35);
+        .rgb-btn-wrapper:hover,
+        .rgb-btn-wrapper:focus-within {
+            transform: translateY(-2px) scale(1.03);
+            animation: spinRGB 1.4s linear infinite, dlGlow 3.2s linear infinite;
+        }
+
+        /* hover: button fill turns into flowing neon rainbow (same idea as Download) */
+        .rgb-btn-wrapper:hover > a,
+        .rgb-btn-wrapper:hover > button,
+        .rgb-btn-wrapper:focus-within > a,
+        .rgb-btn-wrapper:focus-within > button {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.22), rgba(0, 0, 0, 0.22)),
+                linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0040ff, #bf00ff, #ff0040);
+            background-size: 100% 100%, 200% 100%;
+            color: #ffffff;
+            text-shadow: 0 0 8px rgba(0, 0, 0, 0.7), 0 0 2px rgba(0, 0, 0, 0.9);
+            animation: btnFlow 1.6s linear infinite;
+        }
+
+        @keyframes btnFlow {
+            from { background-position: 0 0, 0% 0; }
+            to   { background-position: 0 0, 200% 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .rgb-btn-wrapper:hover,
+            .rgb-btn-wrapper:focus-within { animation: none; box-shadow: 0 0 14px #00ffff; }
+            .rgb-btn-wrapper:hover > a,
+            .rgb-btn-wrapper:hover > button { animation: none; }
         }
 
         .btn-sileo {
@@ -357,6 +384,80 @@
         .subtitle, .repo-url-tag, .packages-header, .pkg-title, .pkg-meta, .pkg-desc, .pkg-status {
             text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 10px rgba(0, 0, 0, 0.7);
         }
+
+        .pager {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            margin-top: 14px;
+        }
+
+        .pager button {
+            min-width: 36px;
+            height: 36px;
+            padding: 0 10px;
+            background: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.08)), #14161f;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: #e2e6f3;
+            font-size: 13px;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.15s ease, border-color 0.2s ease;
+        }
+
+        .pager button:hover:not(:disabled) {
+            border-color: #00e5ff;
+            transform: translateY(-1px);
+        }
+
+        .pager button:disabled {
+            opacity: 0.35;
+            cursor: default;
+        }
+
+        .pager button.active {
+            background: linear-gradient(135deg, #00d2ff 0%, #7b2cbf 100%);
+            border-color: transparent;
+            color: #fff;
+        }
+
+        .pager .dots {
+            color: #798099;
+            font-size: 13px;
+            padding: 0 2px;
+        }
+
+        /* Sileo / Cydia / Copy: same neon flow as the Download button on hover */
+        .rgb-btn-wrapper:hover,
+        .rgb-btn-wrapper:focus-within {
+            transform: translateY(-3px) scale(1.04);
+            animation: spinRGB 1.6s linear infinite, dlGlow 3.2s linear infinite;
+        }
+
+        .rgb-btn-wrapper:hover .btn-sileo,
+        .rgb-btn-wrapper:hover .btn-cydia,
+        .rgb-btn-wrapper:hover .btn-copy,
+        .rgb-btn-wrapper:focus-within .btn-sileo,
+        .rgb-btn-wrapper:focus-within .btn-cydia,
+        .rgb-btn-wrapper:focus-within .btn-copy {
+            background: linear-gradient(90deg, #ff0040, #ff8000, #ffff00, #00ff40, #00ffff, #0040ff, #bf00ff, #ff0040);
+            background-size: 200% 100%;
+            color: #ffffff !important;
+            text-shadow: 0 0 6px rgba(0, 0, 0, 0.65), 0 1px 2px rgba(0, 0, 0, 0.8);
+            letter-spacing: 0.4px;
+            animation: dlFlow 1.6s linear infinite;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .rgb-btn-wrapper:hover,
+            .rgb-btn-wrapper:focus-within { animation: none; box-shadow: 0 0 16px #00ffff; }
+            .rgb-btn-wrapper:hover .btn-sileo,
+            .rgb-btn-wrapper:hover .btn-cydia,
+            .rgb-btn-wrapper:hover .btn-copy { animation: none; }
+        }
     </style>
 </head>
 <body>
@@ -395,6 +496,7 @@
                 <div id="pkg-list">
                     <div class="pkg-status">Loading packages...</div>
                 </div>
+                <div id="pager" class="pager"></div>
             </div>
         </div>
     </div>
@@ -425,6 +527,73 @@
             const kb = bytes / 1024;
             return kb > 1024 ? (kb / 1024).toFixed(1) + ' MB' : Math.round(kb) + ' KB';
         }
+
+        const PAGE_SIZE = 10;
+        let allPackages = [];
+        let currentPage = 1;
+
+        function esc(str) {
+            return String(str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        }
+
+        function pageList(total, cur) {
+            if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+            const set = new Set([1, total, cur - 1, cur, cur + 1]);
+            const nums = [...set].filter(n => n >= 1 && n <= total).sort((a, b) => a - b);
+            const out = [];
+            nums.forEach((n, i) => {
+                if (i && n - nums[i - 1] > 1) out.push('...');
+                out.push(n);
+            });
+            return out;
+        }
+
+        function renderPage(page, scroll) {
+            const listEl = document.getElementById('pkg-list');
+            const pagerEl = document.getElementById('pager');
+            const totalPages = Math.max(1, Math.ceil(allPackages.length / PAGE_SIZE));
+            currentPage = Math.min(Math.max(page, 1), totalPages);
+
+            const slice = allPackages.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+            listEl.innerHTML = slice.map(pkg => {
+                const name = esc(pkg.Name || pkg.Package || 'Unknown Tweak');
+                const version = pkg.Version ? 'v' + pkg.Version : '';
+                const size = formatBytes(pkg.Size);
+                const meta = esc([version, pkg.Architecture, size].filter(Boolean).join(' \u2022 '));
+                const desc = esc(pkg.Description || 'No description provided.');
+                const cleanPath = pkg.Filename.replace(/^\.\//, '');
+                const downloadUrl = esc(cleanRepoUrl + cleanPath);
+                const fileName = esc(cleanPath.split('/').pop());
+
+                return `
+                    <div class="pkg-item">
+                        <div class="pkg-info">
+                            <div class="pkg-title">${name}</div>
+                            <div class="pkg-meta">${meta}</div>
+                            <div class="pkg-desc">${desc}</div>
+                        </div>
+                        <a class="btn-dl" href="${downloadUrl}" download="${fileName}">Download</a>
+                    </div>
+                `;
+            }).join('');
+
+            if (totalPages === 1) { pagerEl.innerHTML = ''; return; }
+
+            pagerEl.innerHTML =
+                `<button data-p="${currentPage - 1}" ${currentPage === 1 ? 'disabled' : ''} aria-label="Previous page">&lsaquo;</button>` +
+                pageList(totalPages, currentPage).map(n => n === '...'
+                    ? '<span class="dots">&hellip;</span>'
+                    : `<button data-p="${n}" class="${n === currentPage ? 'active' : ''}" ${n === currentPage ? 'aria-current="page"' : ''}>${n}</button>`
+                ).join('') +
+                `<button data-p="${currentPage + 1}" ${currentPage === totalPages ? 'disabled' : ''} aria-label="Next page">&rsaquo;</button>`;
+
+            if (scroll) document.querySelector('.packages-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        document.getElementById('pager').addEventListener('click', e => {
+            const b = e.target.closest('button[data-p]');
+            if (b && !b.disabled) renderPage(parseInt(b.dataset.p, 10), true);
+        });
 
         async function loadPackages() {
             const listEl = document.getElementById('pkg-list');
@@ -457,27 +626,8 @@
                     return;
                 }
 
-                listEl.innerHTML = packages.map(pkg => {
-                    const name = pkg.Name || pkg.Package || 'Unknown Tweak';
-                    const version = pkg.Version ? 'v' + pkg.Version : '';
-                    const size = formatBytes(pkg.Size);
-                    const meta = [version, pkg.Architecture, size].filter(Boolean).join(' • ');
-                    const desc = pkg.Description || 'No description provided.';
-                    const cleanPath = pkg.Filename.replace(/^\.\//, '');
-                    const downloadUrl = cleanRepoUrl + cleanPath;
-                    const fileName = cleanPath.split('/').pop();
-
-                    return `
-                        <div class="pkg-item">
-                            <div class="pkg-info">
-                                <div class="pkg-title">${name}</div>
-                                <div class="pkg-meta">${meta}</div>
-                                <div class="pkg-desc">${desc}</div>
-                            </div>
-                            <a class="btn-dl" href="${downloadUrl}" download="${fileName}">Download</a>
-                        </div>
-                    `;
-                }).join('');
+                allPackages = packages;
+                renderPage(1);
             } catch (err) {
                 listEl.innerHTML = '<div class="pkg-status">Could not load package list.</div>';
             }

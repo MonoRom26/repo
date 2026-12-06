@@ -329,6 +329,22 @@ Description: Spinning 360-degree radial ring home screen layout with RGB neon cl
 Author: Rom
 Name: RadialRingLegacy
 
+Package: com.monorom.spinningheart
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 204
+Depends: mobilesubstrate | substitute, firmware (>= 6.0), firmware (<= 14.3)
+Filename: ./debs/com.monorom.spinningheart_1.0.0_iphoneos-arm.deb
+Size: 41862
+MD5sum: 1834d8135b6e3670d3199e7db79bcc01
+SHA1: 8260813cc8bce92e94009a54a6b12b9329fae781
+SHA256: f888329ae8ee751d911e415bcef2bc40b3b603234d9ea3ac0fb172157343cd92
+Section: Tweaks
+Description: Spinning heart home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 14.3.
+Author: Rom
+Name: spinningHeart
+
 Package: com.officialscheduler.mterminal
 Version: 1.4-5
 Architecture: iphoneos-arm

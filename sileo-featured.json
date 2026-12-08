@@ -4,7 +4,7 @@
   "itemCornerRadius": 12,
   "banners": [
     {
-      "url": "https://github.io",
+      "url": "https://monorom26.github.io/repo/banner.png",
       "title": "MonoRom26 Repo",
       "package": "com.monorom.spinningheart",
       "hideShadow": false

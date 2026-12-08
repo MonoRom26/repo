@@ -140,7 +140,7 @@ SHA1: df03c06fbcea9449f925ecc0bc4e606d627cff3e
 SHA256: 7fc55c1816c198a061c7dc825f487bec0a025c4e08c558f39b5d7019f0ac6407
 Section: HYI - Tweaks
 Homepage: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
-Description: Make your icons dance effect
+Description: Make your icons dance
 Author: Reed Weichler <repo@hackyouriphone.org>
 Depiction: http://repo.hackyouriphone.org/depiction/depiction.php?filename=cylinder
 Name: Cylinder
@@ -367,6 +367,22 @@ Icon: file:///Applications/MTerminal.app/Icon.png
 Name: MTerminal
 Sponsor: thebigboss.org <http://thebigboss.org>
 
+Package: com.parrotgeek.ifilefix
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: parrotgeek1 <parrotgeek1@gmail.com>
+Pre-Depends: grep, sed
+Depends: eu.heinelt.ifile
+Filename: ./debs/ifilefix.deb
+Size: 756
+MD5sum: 29dd062adc54c9db0dfb29aee4a268dc
+SHA1: b0e7c30321448daf149f341e9b869066996890a4
+SHA256: ab604ee96f79aa4163c87fccbb6f379693e4a09bb3d6ab2d79345f053100d8c1
+Section: Tweaks
+Description: Fixes iFile crash on launch.
+Author: parrotgeek1 <parrotgeek1@gmail.com>
+Name: iFile Crash Fix
+
 Package: com.phoenix.sbsflashtoggle
 Version: 1.0
 Architecture: iphoneos-arm
@@ -475,6 +491,56 @@ Section: Utilities
 Homepage: http://www.gnu.org/software/coreutils/
 Description: core set of Unix shell utilities from GNU
 Name: Core Utilities
+
+Package: ipwnderlite
+Version: 1.0.71
+Architecture: iphoneos-arm64
+Maintainer: sakuRdev/dora2ios
+Depends: firmware (>= 15.0), curl, com.ra9stuff.accessoryalertblocker
+Filename: ./debs/ipwnderlite_1.0.71_iphoneos-arm64.deb
+Size: 19044
+MD5sum: 7f36c0683c502d331a8a1e771cabc4c1
+SHA1: e62c54081abc99beb91b4df2dd9eb76d919a8e1b
+SHA256: bd9ca18f9dda1f83bf21de343f9672ce96480733f35caa9c9f16035972974037
+Section: System
+Description: iPwnder Lite for iPhoneOS.
+Author: sakuRdev/dora2ios
+Depiction: https://raw.githubusercontent.com/dora2ios/ipwnder_lite/fba4c52bfeaa44ea2a51cd89e0fc48a906d31d9d/README.md
+Name: iPwnder Lite (Rootless)
+
+Package: ipwnderlite32
+Version: 1.0.71
+Architecture: iphoneos-arm
+Maintainer: sakuRdev/dora2ios
+Depends: firmware (>= 9.0), firmware (<< 11.0), curl, com.ra9stuff.accessoryalertblocker
+Conflicts: ipwnderlite
+Filename: ./debs/ipwnderlite32_1.0.71_iphoneos-arm.deb
+Size: 22848
+MD5sum: 4e16652fbe9c5f61d63528743977a587
+SHA1: 81068d6e13f0e211b9672e18c66d3d600fbd1a82
+SHA256: 8afe30ea7782024e2067dae866385f5b1b7a9daa3f98a0cbba7b10b2c1b14fef
+Section: System
+Description: iPwnder Lite for iPhoneOS.
+Author: sakuRdev/dora2ios
+Depiction: https://raw.githubusercontent.com/dora2ios/ipwnder_lite/fba4c52bfeaa44ea2a51cd89e0fc48a906d31d9d/README.md
+Name: iPwnder Lite
+
+Package: ipwnderlite64
+Version: 1.0.71
+Architecture: iphoneos-arm
+Maintainer: sakuRdev/dora2ios
+Depends: firmware (>= 11.0), curl, com.ra9stuff.accessoryalertblocker
+Conflicts: ipwnderlite
+Filename: ./debs/ipwnderlite64_1.0.71_iphoneos-arm.deb
+Size: 22998
+MD5sum: 0fc18218f9a641e44925e1e29749e214
+SHA1: 5839832817ab393dbc5e74cc3c946f94cc1c245b
+SHA256: 965545ead1df8c9f02f7a9542c2efdf0221080e771ce79256635fa261c67951c
+Section: System
+Description: iPwnder Lite for iPhoneOS.
+Author: sakuRdev/dora2ios
+Depiction: https://raw.githubusercontent.com/dora2ios/ipwnder_lite/fba4c52bfeaa44ea2a51cd89e0fc48a906d31d9d/README.md
+Name: iPwnder Lite (iOS 11+)
 
 Package: kloader
 Version: 1.0

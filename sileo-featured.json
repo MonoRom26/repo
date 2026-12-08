@@ -13,7 +13,7 @@
       "url": "https://monorom26.github.io/repo/banner.png",
       "title": "RadialRingspin",
       "package": "com.monorom.radialringlegacy",
-      "hideShadow": true
+      "hideShadow": false
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{2436, 1125}",
+  "itemCornerRadius": 12,
+  "banners": [
+    {
+      "url": "https://github.io",
+      "title": "MonoRom26 Repo",
+      "package": "com.monorom.spinningheart",
+      "hideShadow": false
+    }
+  ]
+}

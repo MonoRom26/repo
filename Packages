@@ -709,7 +709,7 @@ Size: 35056
 MD5sum: 6af9d89c5399c9e4261f7f8758c9863a
 SHA1: 3061d85e3c7b7aefa4054a1a2e370fe1bec01fc5
 SHA256: 4993ba281653242ca040c9c2cbce432928af5c781690960cce8f1bd4d0f29e78
-Section: Tweaks
+Section: MonoRom
 Description: for iOS 6.1.3 to 14.3.
 Author: Rom
 Name: RadialRingLegacy
@@ -725,7 +725,7 @@ Size: 17700
 MD5sum: 20641c69cff00e197ceaa5464d12808f
 SHA1: 8a1355af71634cdd85d769ecab77826f6851776e
 SHA256: f28e90256d26c0bd510fa084b84966e675918ffdef9238bdc0cb42efde06cdbe
-Section: Tweaks
+Section: MonoRom
 Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
 Author: Rom
 Name: RadialRingLegacy
@@ -741,7 +741,7 @@ Size: 37736
 MD5sum: 3095378d76552a175a526ef329dab2f0
 SHA1: 7f73c2abe0af1a98b667a583d150967e9091a807
 SHA256: 57010446e62191bd5e879a008c139d96ad60c8318331d86aa5920c09825ec123
-Section: Tweaks
+Section: MonoRom
 Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
 Author: Rom
 Name: RadialRingLegacy
@@ -757,7 +757,7 @@ Size: 41862
 MD5sum: 1834d8135b6e3670d3199e7db79bcc01
 SHA1: 8260813cc8bce92e94009a54a6b12b9329fae781
 SHA256: f888329ae8ee751d911e415bcef2bc40b3b603234d9ea3ac0fb172157343cd92
-Section: Tweaks
+Section: MonoRom
 Description: Spinning heart home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 14.3.
 Author: Rom
 Name: spinningHeart

@@ -698,6 +698,38 @@ Description: More device support for kDFUApp
 Author: LukeZGD
 Name: kDFUApp Bundles
 
+Package: com.monorom.lockscreenfluid
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm.deb
+Size: 11328
+MD5sum: 3af278d952b96a85788146e5785ec940
+SHA1: 137fcdd682f6177039e2d54867509612e0f29bb7
+SHA256: 26be5c8c1150393fb928f4500d748329e8a8fbd1222d4491f2e1dd1ba5c24ada
+Section: MonoRom
+Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: MonoRom
+Name: LockScreenFluid
+
+Package: com.monorom.lockscreenfluid
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: MonoRom
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm64.deb
+Size: 11276
+MD5sum: 09650534fd8765dcab7e041236908ea7
+SHA1: d29bac7c43fd472fecab5f5a0921499d954d1589
+SHA256: b6e108caed71d72a977e041dedaff503d9179d525b14ab39865f38d5cf2dc3ae
+Section: MonoRom
+Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: MonoRom
+Name: LockScreenFluid
+
 Package: com.monorom.radialring
 Version: 1.0.0
 Architecture: iphoneos-arm

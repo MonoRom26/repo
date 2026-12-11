@@ -144,22 +144,6 @@ Name: APR (/usr/lib)
 
 Package: com.4nni3.coolcc
 Version: 1:4.0
-Architecture: iphoneos-arm64
-Maintainer: 4nni3 <4nni3.14@gmail.com>
-Installed-Size: 328
-Depends: mobilesubstrate,preferenceloader,com.creaturesurvive.libcscolorpicker
-Filename: ./debs/com.4nni3.coolcc_1_4.0_iphoneos-arm64.deb
-Size: 43120
-MD5sum: deb4f9082296c889abdfae6190570e96
-SHA1: 4c618650395925ac2fc134d67c22fd50db9a336a
-SHA256: 8e892b3ed893cd307bd91a83370f7139f3d9d2ea72db764d6697b7f6ee1b4c62
-Section: Tweaks
-Description: Makes ControlCenter cool.
-Author: 4nni3 <4nni3.14@gmail.com>
-Name: CoolCC
-
-Package: com.4nni3.coolcc
-Version: 1:4.0
 Architecture: iphoneos-arm
 Maintainer: 4nni3 <4nni3.14@gmail.com>
 Installed-Size: 328
@@ -169,6 +153,22 @@ Size: 40440
 MD5sum: 6b2db277637ccb354bb2a0e70704df74
 SHA1: 60c8de3b5b8d3674a27788011fa329573bd0c8e3
 SHA256: d18d723c5f8a0ce3e1461bf22def7e80e7876ffaaafd582228d20b592ba13abe
+Section: Tweaks
+Description: Makes ControlCenter cool.
+Author: 4nni3 <4nni3.14@gmail.com>
+Name: CoolCC
+
+Package: com.4nni3.coolcc
+Version: 1:4.0
+Architecture: iphoneos-arm64
+Maintainer: 4nni3 <4nni3.14@gmail.com>
+Installed-Size: 328
+Depends: mobilesubstrate,preferenceloader,com.creaturesurvive.libcscolorpicker
+Filename: ./debs/com.4nni3.coolcc_1_4.0_iphoneos-arm64.deb
+Size: 43120
+MD5sum: deb4f9082296c889abdfae6190570e96
+SHA1: 4c618650395925ac2fc134d67c22fd50db9a336a
+SHA256: 8e892b3ed893cd307bd91a83370f7139f3d9d2ea72db764d6697b7f6ee1b4c62
 Section: Tweaks
 Description: Makes ControlCenter cool.
 Author: 4nni3 <4nni3.14@gmail.com>
@@ -234,26 +234,6 @@ Sponsor: CodeThemed <http://www.codethemed.com/>
 
 Package: com.creaturesurvive.libcscolorpicker
 Version: 1.0.6
-Architecture: iphoneos-arm64
-Maintainer: CreatureSurvive <support@creaturecoding.com>
-Installed-Size: 960
-Pre-Depends: firmware (>= 7.0)
-Filename: ./debs/com.creaturesurvive.libcscolorpicker_1.0.6_iphoneos-arm64.deb
-Size: 206352
-MD5sum: bc3b47252a5f1ac8c0cc1e4e28cc4891
-SHA1: de1df8e04e647361adaf8ded1d2061ee8f91dc17
-SHA256: 8bda84f9bee823a35e50baf62d30216a1b954ff2eb1862d933988808592a30f8
-Section: System
-Homepage: https://creaturecoding.com/
-Description: A minimal color picker library for developers
-Tag: purpose::extension, compatible_min::iosiOS7
-Author: CreatureSurvive <support@creaturecoding.com>
-Depiction: https://creaturecoding.com/?page=depiction&id=libcscolorpicker
-Name: libCSColorPicker
-Sileodepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcscolorpicker
-
-Package: com.creaturesurvive.libcscolorpicker
-Version: 1.0.6
 Architecture: iphoneos-arm
 Maintainer: CreatureSurvive <support@creaturecoding.com>
 Installed-Size: 960
@@ -272,21 +252,25 @@ Depiction: https://creaturecoding.com/?page=depiction&id=libcscolorpicker
 Name: libCSColorPicker
 Sileodepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcscolorpicker
 
-Package: com.dev.assistiveneonrgb
-Version: 1.1.0
+Package: com.creaturesurvive.libcscolorpicker
+Version: 1.0.6
 Architecture: iphoneos-arm64
-Maintainer: Developer
-Installed-Size: 368
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: ./debs/AssistiveNeonRGB-Rootless-iOS15-16.deb
-Size: 13708
-MD5sum: 5bf7f0b1f91f3bf43df2fb51250d3089
-SHA1: aaf2d583aa4d3f28525c48b79b76ec5d82d07a94
-SHA256: e1bc44dd5f95a0f2fd8c04defbb96672b31690ef4399789298c384c4cf990d9a
-Section: Tweaks
-Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
-Author: Developer
-Name: AssistiveNeonRGB
+Maintainer: CreatureSurvive <support@creaturecoding.com>
+Installed-Size: 960
+Pre-Depends: firmware (>= 7.0)
+Filename: ./debs/com.creaturesurvive.libcscolorpicker_1.0.6_iphoneos-arm64.deb
+Size: 206352
+MD5sum: bc3b47252a5f1ac8c0cc1e4e28cc4891
+SHA1: de1df8e04e647361adaf8ded1d2061ee8f91dc17
+SHA256: 8bda84f9bee823a35e50baf62d30216a1b954ff2eb1862d933988808592a30f8
+Section: System
+Homepage: https://creaturecoding.com/
+Description: A minimal color picker library for developers
+Tag: purpose::extension, compatible_min::iosiOS7
+Author: CreatureSurvive <support@creaturecoding.com>
+Depiction: https://creaturecoding.com/?page=depiction&id=libcscolorpicker
+Name: libCSColorPicker
+Sileodepiction: https://creaturecoding.com/sileo/depiction/?package_id=libcscolorpicker
 
 Package: com.dev.assistiveneonrgb
 Version: 1.1.0
@@ -299,6 +283,22 @@ Size: 13614
 MD5sum: 39dd74ac86243aaba3694786a7c20190
 SHA1: 0f910cd5597537fddf4c5502ea48710dde2ad05f
 SHA256: da24c9bd3fa52cf88c6eb1aa4748e22aa0a3c06eaab0dc1066c422fee7742826
+Section: Tweaks
+Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
+Author: Developer
+Name: AssistiveNeonRGB
+
+Package: com.dev.assistiveneonrgb
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Developer
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/AssistiveNeonRGB-Rootless-iOS15-16.deb
+Size: 13708
+MD5sum: 5bf7f0b1f91f3bf43df2fb51250d3089
+SHA1: aaf2d583aa4d3f28525c48b79b76ec5d82d07a94
+SHA256: e1bc44dd5f95a0f2fd8c04defbb96672b31690ef4399789298c384c4cf990d9a
 Section: Tweaks
 Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
 Author: Developer
@@ -468,11 +468,11 @@ Architecture: iphoneos-arm
 Maintainer: Alban Diquet <alban@isecpartners.com>
 Installed-Size: 76
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.isecpartners.nabla.sslkillswitch_v0.6-iOS_7.0.deb
-Size: 6932
-MD5sum: 6cce8560d4951adffd2519d4469c45ee
-SHA1: f9501ab76e4ea1ebfcb5eb501fe5ca7e077ea195
-SHA256: 0d4b15cde7f22b49ec556de7bd08cf80ca22eadeeaeed01e4dc9627d86e1c72d
+Filename: ./debs/com.isecpartners.nabla.sslkillswitch_0.6-1_iphoneos-arm.deb
+Size: 7370
+MD5sum: 9f0c266a41661783b58e9a1077fc5263
+SHA1: e1a1a639b70dd78da5fb9bd2ef48147871a3599c
+SHA256: 1394d5d6bf0343f35c3191d2eff97bca399e9841286c09b265d76b58513040e7
 Section: Tweaks
 Description: Blackbox tool to disable SSL certificate validation - including certificate pinning - within iOS Apps.
 Author: Alban Diquet <alban@isecpartners.com>
@@ -484,11 +484,11 @@ Architecture: iphoneos-arm
 Maintainer: Alban Diquet <alban@isecpartners.com>
 Installed-Size: 76
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.isecpartners.nabla.sslkillswitch_0.6-1_iphoneos-arm.deb
-Size: 7370
-MD5sum: 9f0c266a41661783b58e9a1077fc5263
-SHA1: e1a1a639b70dd78da5fb9bd2ef48147871a3599c
-SHA256: 1394d5d6bf0343f35c3191d2eff97bca399e9841286c09b265d76b58513040e7
+Filename: ./debs/com.isecpartners.nabla.sslkillswitch_v0.6-iOS_7.0.deb
+Size: 6932
+MD5sum: 6cce8560d4951adffd2519d4469c45ee
+SHA1: f9501ab76e4ea1ebfcb5eb501fe5ca7e077ea195
+SHA256: 0d4b15cde7f22b49ec556de7bd08cf80ca22eadeeaeed01e4dc9627d86e1c72d
 Section: Tweaks
 Description: Blackbox tool to disable SSL certificate validation - including certificate pinning - within iOS Apps.
 Author: Alban Diquet <alban@isecpartners.com>
@@ -705,28 +705,12 @@ Maintainer: MonoRom
 Installed-Size: 188
 Depends: mobilesubstrate | substitute, firmware (>= 6.0), firmware (<= 14.3)
 Filename: ./debs/com.monorom.radialring_1.0.0_iphoneos-arm.deb
-Size: 35056
-MD5sum: 6af9d89c5399c9e4261f7f8758c9863a
-SHA1: 3061d85e3c7b7aefa4054a1a2e370fe1bec01fc5
-SHA256: 4993ba281653242ca040c9c2cbce432928af5c781690960cce8f1bd4d0f29e78
-Section: Tweaks
+Size: 35068
+MD5sum: 2b5224cf865a96709f451a44dbb6a6d6
+SHA1: d62b2dd2d534e973d5a4c663293dc4d79f2c6113
+SHA256: ef13cef75c14a05f1018510726e8a6f5b4e1d353a23de825b4fecb586930ff61
+Section: MonoRom
 Description: for iOS 6.1.3 to 14.3.
-Author: Rom
-Name: RadialRingLegacy
-
-Package: com.monorom.radialringlegacy
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: MonoRom
-Installed-Size: 204
-Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 16.7.16)
-Filename: ./debs/com.monorom.radialringlegacy_1.0.0_iphoneos-arm.deb
-Size: 37736
-MD5sum: 3095378d76552a175a526ef329dab2f0
-SHA1: 7f73c2abe0af1a98b667a583d150967e9091a807
-SHA256: 57010446e62191bd5e879a008c139d96ad60c8318331d86aa5920c09825ec123
-Section: Tweaks
-Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
 Author: Rom
 Name: RadialRingLegacy
 
@@ -741,6 +725,22 @@ Size: 17700
 MD5sum: 20641c69cff00e197ceaa5464d12808f
 SHA1: 8a1355af71634cdd85d769ecab77826f6851776e
 SHA256: f28e90256d26c0bd510fa084b84966e675918ffdef9238bdc0cb42efde06cdbe
+Section: Tweaks
+Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
+Author: Rom
+Name: RadialRingLegacy
+
+Package: com.monorom.radialringlegacy
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 204
+Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 16.7.16)
+Filename: ./debs/com.monorom.radialringlegacy_1.0.0_iphoneos-arm.deb
+Size: 37736
+MD5sum: 3095378d76552a175a526ef329dab2f0
+SHA1: 7f73c2abe0af1a98b667a583d150967e9091a807
+SHA256: 57010446e62191bd5e879a008c139d96ad60c8318331d86aa5920c09825ec123
 Section: Tweaks
 Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
 Author: Rom
@@ -914,24 +914,6 @@ Name: ModernUI
 
 Package: com.pholic.modernuiplus
 Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: pholic <pholic@gmail.com>
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 13)
-Replaces: com.pholic.modernui, com.huis.halfipad, com.ryannair05.little11, com.VitaTaf.HomeGesture, com.ioscreatix.littlex
-Filename: ./debs/com.pholic.modernuiplus_1.0.1_iphoneos-arm64.deb
-Size: 5454
-MD5sum: 10400e21293ecefc9884abbdd1f4ea41
-SHA1: af81904f0a978348716cda43698ce538698f71fa
-SHA256: f593772210a54987777805458efccdbf0db024a12091b670bf2cbdca81f064fd
-Section: Tweaks
-Description: Modern gestures for IOS 13 & 14, no large titles, no dock background, percentage inside the battery, iPad status bar and switcher, no breadcrumbs, no icon fly in, fast app opening animations, no configuration options.
-Author: pholic
-Conflict: com.huis.halfipad, com.ryannair05.little11, com.VitaTaf.HomeGesture, com.ioscreatix.littlex
-Name: ModernUI Plus
-
-Package: com.pholic.modernuiplus
-Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: pholic <pholic@gmail.com>
 Installed-Size: 272
@@ -948,21 +930,23 @@ Author: pholic
 Conflict: com.huis.halfipad, com.ryannair05.little11, com.VitaTaf.HomeGesture, com.ioscreatix.littlex
 Name: ModernUI Plus
 
-Package: com.ra9stuff.accessoryalertblocker
-Version: 0.0.1-2
-Architecture: iphoneos-arm
-Maintainer: rA9stuff
-Installed-Size: 216
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.ra9stuff.accessoryalertblocker_0.0.1_iphoneos-arm.deb
-Size: 4908
-MD5sum: fd284f54ce49e93397e462947f5f1ad2
-SHA1: 3518e993db934723dfaaf5b7fd83f3d49b10c4c1
-SHA256: a5663a19248dce79aa74b7f23b75b3dc893260012cfa9ff908675721da0f9844
+Package: com.pholic.modernuiplus
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: pholic <pholic@gmail.com>
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 13)
+Replaces: com.pholic.modernui, com.huis.halfipad, com.ryannair05.little11, com.VitaTaf.HomeGesture, com.ioscreatix.littlex
+Filename: ./debs/com.pholic.modernuiplus_1.0.1_iphoneos-arm64.deb
+Size: 5454
+MD5sum: 10400e21293ecefc9884abbdd1f4ea41
+SHA1: af81904f0a978348716cda43698ce538698f71fa
+SHA256: f593772210a54987777805458efccdbf0db024a12091b670bf2cbdca81f064fd
 Section: Tweaks
-Description: blocks downloading accessory firmware alert.
-Author: rA9stuff
-Name: accessoryalertblocker
+Description: Modern gestures for IOS 13 & 14, no large titles, no dock background, percentage inside the battery, iPad status bar and switcher, no breadcrumbs, no icon fly in, fast app opening animations, no configuration options.
+Author: pholic
+Conflict: com.huis.halfipad, com.ryannair05.little11, com.VitaTaf.HomeGesture, com.ioscreatix.littlex
+Name: ModernUI Plus
 
 Package: com.ra9stuff.accessoryalertblocker
 Version: 0.0.1-2
@@ -975,6 +959,22 @@ Size: 4970
 MD5sum: c585aca0c818a74d52b2e045b29d9fd2
 SHA1: ab44734d1b78494d2bbf3d61c5e79f6959aa4d79
 SHA256: a38c9303115330e1abc471bc21136622c532255c4a1a35dfd82143255a656760
+Section: Tweaks
+Description: blocks downloading accessory firmware alert.
+Author: rA9stuff
+Name: accessoryalertblocker
+
+Package: com.ra9stuff.accessoryalertblocker
+Version: 0.0.1-2
+Architecture: iphoneos-arm
+Maintainer: rA9stuff
+Installed-Size: 216
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.ra9stuff.accessoryalertblocker_0.0.1_iphoneos-arm.deb
+Size: 4908
+MD5sum: fd284f54ce49e93397e462947f5f1ad2
+SHA1: 3518e993db934723dfaaf5b7fd83f3d49b10c4c1
+SHA256: a5663a19248dce79aa74b7f23b75b3dc893260012cfa9ff908675721da0f9844
 Section: Tweaks
 Description: blocks downloading accessory firmware alert.
 Author: rA9stuff
@@ -1038,18 +1038,18 @@ Name: procyon untether
 
 Package: com.tomaszpoliszuk.magsafecontroller
 Version: 1.1.3
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: BigBoss <bigboss@thebigboss.org>
 Installed-Size: 496
 Depends: firmware (>= 12.0), mobilesubstrate, preferenceloader
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Replaces: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Provides: com.tomaszpoliszuk.lockscreenbatterymagsafe
-Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.3_iphoneos-arm64.deb
-Size: 102934
-MD5sum: f88a4f6402a9af6333f1f361dd576cf9
-SHA1: 5065af0d4ab1edd2f669dfb9903442070ef9bfc9
-SHA256: de9d6cd4e7347eb128484b46c1a364b80104de6d54e900658fae036b160bf7a0
+Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.3_iphoneos-arm.deb
+Size: 93200
+MD5sum: 32262b3bfb3a9b3745a9de49f9dd8d85
+SHA1: d37954a47a12db43eb443ccdf6e7cc8bf11a03fc
+SHA256: 31e051caf2d0e9e7cccc7d9ccac0c9fa2d99353f3778074b4a17ba12b6085238
 Section: Tweaks
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=magsafecontrollerDp
 Description: Customizable native "MagSafe" charging view
@@ -1063,18 +1063,18 @@ Sponsor: thebigboss.org <http://thebigboss.org>
 
 Package: com.tomaszpoliszuk.magsafecontroller
 Version: 1.1.3
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: BigBoss <bigboss@thebigboss.org>
 Installed-Size: 496
 Depends: firmware (>= 12.0), mobilesubstrate, preferenceloader
 Conflicts: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Replaces: com.tomaszpoliszuk.lockscreenbatterymagsafe
 Provides: com.tomaszpoliszuk.lockscreenbatterymagsafe
-Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.3_iphoneos-arm.deb
-Size: 93200
-MD5sum: 32262b3bfb3a9b3745a9de49f9dd8d85
-SHA1: d37954a47a12db43eb443ccdf6e7cc8bf11a03fc
-SHA256: 31e051caf2d0e9e7cccc7d9ccac0c9fa2d99353f3778074b4a17ba12b6085238
+Filename: ./debs/com.tomaszpoliszuk.magsafecontroller_1.1.3_iphoneos-arm64.deb
+Size: 102934
+MD5sum: f88a4f6402a9af6333f1f361dd576cf9
+SHA1: 5065af0d4ab1edd2f669dfb9903442070ef9bfc9
+SHA256: de9d6cd4e7347eb128484b46c1a364b80104de6d54e900658fae036b160bf7a0
 Section: Tweaks
 Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=magsafecontrollerDp
 Description: Customizable native "MagSafe" charging view
@@ -1136,22 +1136,6 @@ Name: iOS 6.x Khmer Keyboard 5Rows
 
 Package: com.yourname.lockscreenfluid
 Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: YourName
-Installed-Size: 184
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
-Filename: ./debs/com.yourname.lockscreenfluid_1.0.0_iphoneos-arm.deb
-Size: 11328
-MD5sum: 1710782c91105fe8bb44f8263d142bba
-SHA1: 3f4d63e2df37148b6478becc23d0516062a4b0c0
-SHA256: 9064bd39b6d3d2c6e1bdc3fe8269cf15644a72c7457ce7ca6287a54b7a418918
-Section: Tweaks
-Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
-Author: YourName
-Name: LockScreenFluid
-
-Package: com.yourname.lockscreenfluid
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: YourName
 Installed-Size: 184
@@ -1161,6 +1145,22 @@ Size: 11284
 MD5sum: a1c71da492ebe3658c2040c2c4b627a4
 SHA1: fae6a26f86b5dddbcfdd983bc250ba499f64f08f
 SHA256: 2d549561175bdf1683bb13671f23076ba9d397c64c7a74081283bfb7854ebc0f
+Section: Tweaks
+Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: YourName
+Name: LockScreenFluid
+
+Package: com.yourname.lockscreenfluid
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: YourName
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/com.yourname.lockscreenfluid_1.0.0_iphoneos-arm.deb
+Size: 11328
+MD5sum: 1710782c91105fe8bb44f8263d142bba
+SHA1: 3f4d63e2df37148b6478becc23d0516062a4b0c0
+SHA256: 9064bd39b6d3d2c6e1bdc3fe8269cf15644a72c7457ce7ca6287a54b7a418918
 Section: Tweaks
 Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
 Author: YourName
@@ -1325,14 +1325,14 @@ Name: libpartialzip-1.0.0
 
 Package: me.jjolano.alertdismiss
 Version: 1.0.4
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: jjolano <jjolano@me.com>
 Depends: firmware (>=8.0), mobilesubstrate, preferenceloader, firmware (>= 8.0)
-Filename: ./debs/me.jjolano.alertdismiss_1.0.4_iphoneos-arm64.deb
-Size: 14936
-MD5sum: aafdecff1cda78f7877a373dcf4c0e07
-SHA1: 9b4ad7ec99a3b1480af36fc7f4dceb31b5bb1167
-SHA256: 33ef491d32f1f7642b0710aba11db3ad5c11bde9800f92d2ce46a62544b23872
+Filename: ./debs/me.jjolano.alertdismiss.deb
+Size: 25240
+MD5sum: 2282ea8ff09e382807e1aa3399996d8d
+SHA1: a0d8427704e3e458e1ed7c373d1ff236c58e1ffc
+SHA256: d7ad8fa1edf908499c807075ee62b947cd1b329300d0dc12cdf79171e69f2fb1
 Section: Tweaks
 Homepage: https://shuga.co/
 Description: Add a Force Dismiss button to any UIAlertController.
@@ -1345,14 +1345,14 @@ Sileodepiction: https://ios.jjolano.me/depiction/native/me.jjolano.alertdismiss.
 
 Package: me.jjolano.alertdismiss
 Version: 1.0.4
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: jjolano <jjolano@me.com>
 Depends: firmware (>=8.0), mobilesubstrate, preferenceloader, firmware (>= 8.0)
-Filename: ./debs/me.jjolano.alertdismiss.deb
-Size: 25240
-MD5sum: 2282ea8ff09e382807e1aa3399996d8d
-SHA1: a0d8427704e3e458e1ed7c373d1ff236c58e1ffc
-SHA256: d7ad8fa1edf908499c807075ee62b947cd1b329300d0dc12cdf79171e69f2fb1
+Filename: ./debs/me.jjolano.alertdismiss_1.0.4_iphoneos-arm64.deb
+Size: 14936
+MD5sum: aafdecff1cda78f7877a373dcf4c0e07
+SHA1: 9b4ad7ec99a3b1480af36fc7f4dceb31b5bb1167
+SHA256: 33ef491d32f1f7642b0710aba11db3ad5c11bde9800f92d2ce46a62544b23872
 Section: Tweaks
 Homepage: https://shuga.co/
 Description: Add a Force Dismiss button to any UIAlertController.

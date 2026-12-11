@@ -666,6 +666,38 @@ Description: More device support for kDFUApp
 Author: LukeZGD
 Name: kDFUApp Bundles
 
+Package: com.monorom.assistiveneonrgb
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: MonoRom
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/AssistiveNeonRGB-Rootless-iOS15-16.deb
+Size: 13706
+MD5sum: ff968caeccf68eecea2d90b47f4b71a8
+SHA1: ba85e69f7544d15fac78fc7d80640b567d643e4c
+SHA256: b79f50a8c4194953b76e5cad85a55507b2e7e1ee4ecd5b021885c9b9da2cc82e
+Section: MonoRom
+Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
+Author: MonoRom
+Name: AssistiveNeonRGB
+
+Package: com.monorom.assistiveneonrgb
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/AssistiveNeonRGB-Rootful-iOS14.deb
+Size: 13610
+MD5sum: c8b435691b834a6688f7da5e43370e94
+SHA1: ac6cde23ea7f0cbeeeea854d6cbb7bd5c189b771
+SHA256: f78a7abd06bfa05d326cec09be38c7e50916e80b2b2cf275bf33bc86473e87f0
+Section: MonoRom
+Description: Animated RGB neon full-frame border around AssistiveTouch & menu with Settings preferences (iOS 14.0 - 16.7.16).
+Author: MonoRom
+Name: AssistiveNeonRGB
+
 Package: com.monorom.lockscreenfluid
 Version: 1.0.0
 Architecture: iphoneos-arm

@@ -1118,6 +1118,38 @@ Description: Khmer keyboard for iOS 6.x Khmer Keyboard 5Rows ...................
 Author: 4KhmeriPhone <yemnob44@gmail.com>
 Name: iOS 6.x Khmer Keyboard 5Rows
 
+Package: com.yourname.lockscreenfluid
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: YourName
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/com.yourname.lockscreenfluid_1.0.0_iphoneos-arm.deb
+Size: 11328
+MD5sum: 1710782c91105fe8bb44f8263d142bba
+SHA1: 3f4d63e2df37148b6478becc23d0516062a4b0c0
+SHA256: 9064bd39b6d3d2c6e1bdc3fe8269cf15644a72c7457ce7ca6287a54b7a418918
+Section: Tweaks
+Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: YourName
+Name: LockScreenFluid
+
+Package: com.yourname.lockscreenfluid
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: YourName
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/com.yourname.lockscreenfluid_1.0.0_iphoneos-arm64.deb
+Size: 11284
+MD5sum: a1c71da492ebe3658c2040c2c4b627a4
+SHA1: fae6a26f86b5dddbcfdd983bc250ba499f64f08f
+SHA256: 2d549561175bdf1683bb13671f23076ba9d397c64c7a74081283bfb7854ebc0f
+Section: Tweaks
+Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: YourName
+Name: LockScreenFluid
+
 Package: coreutils
 Version: 8.12-13
 Architecture: iphoneos-arm

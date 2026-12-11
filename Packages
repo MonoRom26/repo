@@ -714,7 +714,7 @@ Description: Spinning 360-degree radial ring home screen layout with RGB neon cl
 Author: Rom
 Name: RadialRingLegacy
 
-Package: com.monorom.radialringlegacy
+Package: com.mono.radialringlegacy
 Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: MonoRom
@@ -726,7 +726,7 @@ MD5sum: b201599e6b9723c15bc0b22bb870a30f
 SHA1: 6a885efd29867cfae342980772dc73727851dd03
 SHA256: 5e0b1c19a4e053acbb12af140228f89dd13af9b988c6f6192ff77105c1793212
 Section: Tweaks
-Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 14.3.
+Description:iOS 6.1.3 to 14.3.
 Author: Rom
 Name: RadialRingLegacy
 

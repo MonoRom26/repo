@@ -710,7 +710,7 @@ MD5sum: 6af9d89c5399c9e4261f7f8758c9863a
 SHA1: 3061d85e3c7b7aefa4054a1a2e370fe1bec01fc5
 SHA256: 4993ba281653242ca040c9c2cbce432928af5c781690960cce8f1bd4d0f29e78
 Section: MonoRom
-Description: for iOS 6.1.3 to 14.3.
+Description: for iOS 6.1.3 to 14.3. no Dock rgb
 Author: Rom
 Name: RadialRingLegacy
 

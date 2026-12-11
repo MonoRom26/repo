@@ -705,12 +705,12 @@ Maintainer: MonoRom
 Installed-Size: 184
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
 Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm.deb
-Size: 11328
-MD5sum: 3af278d952b96a85788146e5785ec940
-SHA1: 137fcdd682f6177039e2d54867509612e0f29bb7
-SHA256: 26be5c8c1150393fb928f4500d748329e8a8fbd1222d4491f2e1dd1ba5c24ada
+Size: 11314
+MD5sum: b4ec54d408183b92a852a53bd06b3a88
+SHA1: 754af77f47bdffbfea69650e28443b542bb4cfdb
+SHA256: 0fe9aa2552570bfc4678f920f8d7c0b94fa8f798ced7ce376c29b01e14ebd9b3
 Section: MonoRom
-Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Description: fluid v2 from Lively wallpaper on the iOS 14-16 lock screen (Rootful & Rootless).
 Author: MonoRom
 Name: LockScreenFluid
 
@@ -721,12 +721,12 @@ Maintainer: MonoRom
 Installed-Size: 184
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
 Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm64.deb
-Size: 11276
-MD5sum: 09650534fd8765dcab7e041236908ea7
-SHA1: d29bac7c43fd472fecab5f5a0921499d954d1589
-SHA256: b6e108caed71d72a977e041dedaff503d9179d525b14ab39865f38d5cf2dc3ae
+Size: 11286
+MD5sum: 766a830f78025f6068d1fb3c40a656e5
+SHA1: 785a6306de4e355f449842b0953f0bf0d9eb2bb1
+SHA256: 922b9eeef28376224190505cddb114a31928dbff701f89b827ddd3d5e2f8cca7
 Section: MonoRom
-Description: Interactive HTML5/WebGL fluid simulation on the iOS 14-16 lock screen (Rootful & Rootless).
+Description: fluid v2 from Lively wallpaper on the iOS 14-16 lock screen (Rootful & Rootless).
 Author: MonoRom
 Name: LockScreenFluid
 

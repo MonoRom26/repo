@@ -746,35 +746,35 @@ Description: for iOS 6.1.3 to 14.3.
 Author: Rom
 Name: RadialRingLegacy
 
-Package: com.monorom.radialringlegacy
+Package: com.monorom.radialring
 Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: MonoRom
-Installed-Size: 204
-Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 16.7.16)
-Filename: ./debs/com.monorom.radialringlegacy_1.0.0_iphoneos-arm.deb
-Size: 37736
-MD5sum: 3095378d76552a175a526ef329dab2f0
-SHA1: 7f73c2abe0af1a98b667a583d150967e9091a807
-SHA256: 57010446e62191bd5e879a008c139d96ad60c8318331d86aa5920c09825ec123
-Section: Tweaks
-Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
+Installed-Size: 188
+Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 17.0)
+Filename: ./debs/monoRom/com.monorom.radialring_1.0.0_iphoneos-arm.deb
+Size: 35072
+MD5sum: 5fbf0e08ace82b86a273706e578988f9
+SHA1: 0a207591b56e6af31b5ea6cb1bb08f211d0721b1
+SHA256: a2d85d8552f92c5381d549e2197d11da7b9d016ce2bf7bc4d109d560c92cfd7c
+Section: MonoRom
+Description: for iOS 6.1.3 to 17.0.
 Author: Rom
 Name: RadialRingLegacy
 
-Package: com.monorom.radialringlegacy
+Package: com.monorom.radialring
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: MonoRom
 Installed-Size: 108
-Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 16.7.16)
-Filename: ./debs/com.monorom.radialringlegacy_1.0.0_iphoneos-arm64.deb
-Size: 17700
-MD5sum: 20641c69cff00e197ceaa5464d12808f
-SHA1: 8a1355af71634cdd85d769ecab77826f6851776e
-SHA256: f28e90256d26c0bd510fa084b84966e675918ffdef9238bdc0cb42efde06cdbe
-Section: Tweaks
-Description: Spinning 360-degree radial ring home screen layout with RGB neon clock/stopwatch widget for iOS 6.1.3 to 16.7.16.
+Depends: mobilesubstrate | substitute | ellekit, firmware (>= 6.0), firmware (<= 17.0)
+Filename: ./debs/monoRom/com.monorom.radialring_1.0.0_iphoneos-arm64.deb
+Size: 16580
+MD5sum: 513c0059beb0c4775a3890eab5f08858
+SHA1: af65668315551648f47c12f865221f4539d7746f
+SHA256: 0c93a61e94b127412e73e779d17c5a7c697728ce247ba0a84db4a52330486f61
+Section: MonoRom
+Description: for iOS 6.1.3 to 17.0.
 Author: Rom
 Name: RadialRingLegacy
 

@@ -226,6 +226,70 @@
             box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55);
         }
 
+
+        .search-wrap {
+            position: relative;
+            margin-bottom: 12px;
+        }
+
+        .search-wrap input {
+            width: 100%;
+            height: 42px;
+            padding: 0 40px 0 38px;
+            border-radius: 21px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: 14px;
+            outline: none;
+            -webkit-appearance: none;
+            appearance: none;
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4);
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+
+        .search-wrap input::placeholder { color: #a0a6bd; }
+        .search-wrap input:focus { border-color: #00e5ff; background: rgba(255, 255, 255, 0.16); }
+        .search-wrap input::-webkit-search-cancel-button { display: none; }
+
+        .search-wrap .s-ico {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            width: 16px;
+            height: 16px;
+            margin-top: -8px;
+            opacity: 0.7;
+            pointer-events: none;
+        }
+
+        .search-wrap .s-clear {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            width: 28px;
+            height: 28px;
+            margin-top: -14px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.18);
+            color: #fff;
+            font-size: 16px;
+            line-height: 28px;
+            cursor: pointer;
+            display: none;
+        }
+
+        .search-wrap.has-text .s-clear { display: block; }
+
+        /* skip painting off-screen rows */
+        .pkg-item {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 84px;
+        }
+
         .pkg-badge {
             background: rgba(0, 229, 255, 0.15);
             color: #00e5ff;
@@ -456,7 +520,12 @@
             <div class="packages-section">
                 <div class="tabs" role="tablist">
                     <button class="tab active" data-tab="deb" role="tab" aria-selected="true">Tweaks (.deb) <span id="pkg-count" class="pkg-badge">0</span></button>
-                    <button class="tab" data-tab="ipa" role="tab" aria-selected="false">Apps (.ipa/.tipa) <span id="ipa-count" class="pkg-badge">0</span></button>
+                    <button class="tab" data-tab="ipa" role="tab" aria-selected="false">IPA &amp; Files <span id="ipa-count" class="pkg-badge">0</span></button>
+                </div>
+                <div class="search-wrap" id="search-wrap">
+                    <svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+                    <input id="search" type="search" placeholder="Search tweaks and files..." autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search">
+                    <button class="s-clear" id="s-clear" type="button" aria-label="Clear search">&times;</button>
                 </div>
                 <div id="pkg-list">
                     <div class="pkg-status">Loading packages...</div>
@@ -497,9 +566,16 @@
         const lists = { deb: [], ipa: [] };
         const pages = { deb: 1, ipa: 1 };
         const state = { deb: 'loading', ipa: 'loading' };   // loading | ok | fail
-        const emptyMsg = { deb: 'No .deb files uploaded yet.', ipa: 'No .ipa or .tipa files uploaded yet.' };
-        const failMsg = { deb: 'Could not load package list.', ipa: 'Could not load IPA list.' };
+        const emptyMsg = { deb: 'No .deb files uploaded yet.', ipa: 'No files uploaded yet.' };
+        const failMsg = { deb: 'Could not load package list.', ipa: 'Could not load file list.' };
         let activeTab = 'deb';
+        let terms = [];   // lowercase search words
+
+        // precompute one lowercase string per item so searching is a cheap includes()
+        function index(it) {
+            it.search = (it.title + ' ' + it.meta + ' ' + it.desc + ' ' + it.fileName).toLowerCase();
+            return it;
+        }
 
         function esc(str) {
             return String(str).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -519,13 +595,15 @@
 
         function renderPage(page, scroll) {
             const kind = activeTab;
-            const items = lists[kind];
+            const all = lists[kind];
+            const items = terms.length ? all.filter(it => terms.every(t => it.search.includes(t))) : all;
             const listEl = document.getElementById('pkg-list');
             const pagerEl = document.getElementById('pager');
 
             if (state[kind] !== 'ok' || items.length === 0) {
                 const msg = state[kind] === 'loading' ? 'Loading...'
-                          : state[kind] === 'fail' ? failMsg[kind] : emptyMsg[kind];
+                          : state[kind] === 'fail' ? failMsg[kind]
+                          : (all.length && terms.length) ? 'No results found.' : emptyMsg[kind];
                 listEl.innerHTML = '<div class="pkg-status">' + esc(msg) + '</div>';
                 pagerEl.innerHTML = '';
                 return;
@@ -561,6 +639,26 @@
         document.getElementById('pager').addEventListener('click', e => {
             const b = e.target.closest('button[data-p]');
             if (b && !b.disabled) renderPage(parseInt(b.dataset.p, 10), true);
+        });
+
+        const searchEl = document.getElementById('search');
+        const searchWrap = document.getElementById('search-wrap');
+        let searchTimer;
+        function applySearch() {
+            terms = searchEl.value.toLowerCase().split(/\s+/).filter(Boolean);
+            searchWrap.classList.toggle('has-text', searchEl.value.length > 0);
+            pages.deb = pages.ipa = 1;
+            renderPage(1);
+        }
+        searchEl.addEventListener('input', () => {
+            searchWrap.classList.toggle('has-text', searchEl.value.length > 0);
+            clearTimeout(searchTimer);
+            searchTimer = setTimeout(applySearch, 150);
+        });
+        document.getElementById('s-clear').addEventListener('click', () => {
+            searchEl.value = '';
+            applySearch();
+            searchEl.focus();
         });
 
         document.querySelector('.tabs').addEventListener('click', e => {
@@ -605,6 +703,7 @@
                 }
                 lists.deb = items;
                 state.deb = 'ok';
+                lists.deb.forEach(index);
                 document.getElementById('pkg-count').textContent = items.length;
             } catch (err) {
                 state.deb = 'fail';
@@ -621,7 +720,24 @@
             return { owner: 'MonoRom26', repo: 'repo' };   // fallback
         }
 
+        const FILE_TYPES = {
+            ipa: 'IPA', tipa: 'TIPA (TrollStore)', zip: 'ZIP', rar: 'RAR',
+            dylib: 'DYLIB', mobileconfig: 'Config Profile', tar: 'TAR'
+        };
+        const FILE_EXT = /\.(ipa|tipa|zip|rar|tar|dylib|mobileconfig)$/i;
+        const extOf = n => n.split('.').pop().toLowerCase();
+
         async function loadIpas() {
+            try {
+                const c = JSON.parse(sessionStorage.getItem('ipaCache') || 'null');
+                if (c && Date.now() - c.t < 60000 && Array.isArray(c.items)) {
+                    lists.ipa = c.items.map(index);
+                    state.ipa = 'ok';
+                    document.getElementById('ipa-count').textContent = lists.ipa.length;
+                    if (activeTab === 'ipa') renderPage(pages.ipa);
+                    return;
+                }
+            } catch (e) {}
             try {
                 const { owner, repo } = repoInfo();
                 const response = await fetch('https://api.github.com/repos/' + owner + '/' + repo + '/contents/ipa?t=' + Date.now(),
@@ -630,18 +746,20 @@
                 else {
                     if (!response.ok) throw new Error('GitHub API ' + response.status);
                     const files = (await response.json())
-                        .filter(f => f.type === 'file' && /\.(ipa|tipa)$/i.test(f.name))
+                        .filter(f => f.type === 'file' && FILE_EXT.test(f.name))
                         .sort((a, b) => a.name.localeCompare(b.name));
                     lists.ipa = files.map(f => ({
-                        title: f.name.replace(/\.(ipa|tipa)$/i, '').replace(/_/g, ' '),
-                        meta: [/\.tipa$/i.test(f.name) ? 'TIPA (TrollStore)' : 'IPA', formatBytes(f.size)].filter(Boolean).join(' \u2022 '),
+                        title: f.name.replace(FILE_EXT, '').replace(/_/g, ' '),
+                        meta: [FILE_TYPES[extOf(f.name)], formatBytes(f.size)].filter(Boolean).join(' \u2022 '),
                         desc: f.name,
                         url: cleanRepoUrl + 'ipa/' + encodeURIComponent(f.name),
                         fileName: f.name
                     }));
                     state.ipa = 'ok';
                 }
+                lists.ipa.forEach(index);
                 document.getElementById('ipa-count').textContent = lists.ipa.length;
+                try { sessionStorage.setItem('ipaCache', JSON.stringify({ t: Date.now(), items: lists.ipa })); } catch (e) {}
             } catch (err) {
                 state.ipa = 'fail';
             }

@@ -572,7 +572,17 @@
         let terms = [];   // lowercase search words
 
         // precompute one lowercase string per item so searching is a cheap includes()
+        // custom descriptions from descriptions.json  ( "FileName.ext": "your text" )
+        let descMap = {};
+        const descReady = fetch('descriptions.json?t=' + Date.now())
+            .then(r => r.ok ? r.json() : {})
+            .catch(() => ({}))
+            .then(m => { descMap = (m && typeof m === 'object') ? m : {}; });
+
         function index(it) {
+            if (it.base === undefined) it.base = it.desc;
+            const d = descMap[it.fileName] || descMap['ipa/' + it.fileName];
+            it.desc = (typeof d === 'string' && d.trim()) ? d : it.base;
             it.search = (it.title + ' ' + it.meta + ' ' + it.desc + ' ' + it.fileName).toLowerCase();
             return it;
         }
@@ -703,6 +713,7 @@
                 }
                 lists.deb = items;
                 state.deb = 'ok';
+                await descReady;
                 lists.deb.forEach(index);
                 document.getElementById('pkg-count').textContent = items.length;
             } catch (err) {
@@ -731,6 +742,7 @@
             try {
                 const c = JSON.parse(sessionStorage.getItem('ipaCache') || 'null');
                 if (c && Date.now() - c.t < 60000 && Array.isArray(c.items)) {
+                    await descReady;
                     lists.ipa = c.items.map(index);
                     state.ipa = 'ok';
                     document.getElementById('ipa-count').textContent = lists.ipa.length;
@@ -757,6 +769,7 @@
                     }));
                     state.ipa = 'ok';
                 }
+                await descReady;
                 lists.ipa.forEach(index);
                 document.getElementById('ipa-count').textContent = lists.ipa.length;
                 try { sessionStorage.setItem('ipaCache', JSON.stringify({ t: Date.now(), items: lists.ipa })); } catch (e) {}

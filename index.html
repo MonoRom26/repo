@@ -456,7 +456,7 @@
             <div class="packages-section">
                 <div class="tabs" role="tablist">
                     <button class="tab active" data-tab="deb" role="tab" aria-selected="true">Tweaks (.deb) <span id="pkg-count" class="pkg-badge">0</span></button>
-                    <button class="tab" data-tab="ipa" role="tab" aria-selected="false">Apps (.ipa) <span id="ipa-count" class="pkg-badge">0</span></button>
+                    <button class="tab" data-tab="ipa" role="tab" aria-selected="false">Apps (.ipa/.tipa) <span id="ipa-count" class="pkg-badge">0</span></button>
                 </div>
                 <div id="pkg-list">
                     <div class="pkg-status">Loading packages...</div>
@@ -497,7 +497,7 @@
         const lists = { deb: [], ipa: [] };
         const pages = { deb: 1, ipa: 1 };
         const state = { deb: 'loading', ipa: 'loading' };   // loading | ok | fail
-        const emptyMsg = { deb: 'No .deb files uploaded yet.', ipa: 'No .ipa files uploaded yet.' };
+        const emptyMsg = { deb: 'No .deb files uploaded yet.', ipa: 'No .ipa or .tipa files uploaded yet.' };
         const failMsg = { deb: 'Could not load package list.', ipa: 'Could not load IPA list.' };
         let activeTab = 'deb';
 
@@ -634,7 +634,7 @@
                         .sort((a, b) => a.name.localeCompare(b.name));
                     lists.ipa = files.map(f => ({
                         title: f.name.replace(/\.(ipa|tipa)$/i, '').replace(/_/g, ' '),
-                        meta: ['IPA', formatBytes(f.size)].filter(Boolean).join(' \u2022 '),
+                        meta: [/\.tipa$/i.test(f.name) ? 'TIPA (TrollStore)' : 'IPA', formatBytes(f.size)].filter(Boolean).join(' \u2022 '),
                         desc: f.name,
                         url: cleanRepoUrl + 'ipa/' + encodeURIComponent(f.name),
                         fileName: f.name

@@ -698,37 +698,37 @@ Description: Animated RGB neon full-frame border around AssistiveTouch & menu wi
 Author: MonoRom
 Name: AssistiveNeonRGB
 
-Package: com.monorom.lockscreenfluid
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: MonoRom
-Installed-Size: 184
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
-Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm.deb
-Size: 11314
-MD5sum: b4ec54d408183b92a852a53bd06b3a88
-SHA1: 754af77f47bdffbfea69650e28443b542bb4cfdb
-SHA256: 0fe9aa2552570bfc4678f920f8d7c0b94fa8f798ced7ce376c29b01e14ebd9b3
-Section: MonoRom
-Description: fluid v2 from Lively wallpaper on the iOS 14-16 lock screen (Rootful & Rootless).
-Author: MonoRom
-Name: LockScreenFluid
-
-Package: com.monorom.lockscreenfluid
-Version: 1.0.0
+Package: com.monorom.fluidv2
+Version: 2.0.0
 Architecture: iphoneos-arm64
 Maintainer: MonoRom
 Installed-Size: 184
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
-Filename: ./debs/com.monorom.lockscreenfluid_1.0.0_iphoneos-arm64.deb
-Size: 11286
-MD5sum: 766a830f78025f6068d1fb3c40a656e5
-SHA1: 785a6306de4e355f449842b0953f0bf0d9eb2bb1
-SHA256: 922b9eeef28376224190505cddb114a31928dbff701f89b827ddd3d5e2f8cca7
+Filename: ./debs/monoRom/com.monorom.fluidv2_2.0.0_iphoneos-arm64.deb
+Size: 11272
+MD5sum: 09aad17e2e44b6969f6edafb2824c0ba
+SHA1: 202a8c2e37ec501f6ee5141f68e7a47fc8f29ca9
+SHA256: e3c55c82011b2c050a7881ba6b03201f218811c4ae612131834341005b47017a
 Section: MonoRom
 Description: fluid v2 from Lively wallpaper on the iOS 14-16 lock screen (Rootful & Rootless).
 Author: MonoRom
-Name: LockScreenFluid
+Name: FluidV2
+
+Package: com.monorom.fluidv2
+Version: 2.0.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0)
+Filename: ./debs/monoRom/com.monorom.fluidv2_2.0.0_iphoneos-arm.deb
+Size: 11318
+MD5sum: 5bc8c55a7d5a5dbb3431f23d1301351f
+SHA1: e95fa03e214dea40f75b912b8551adc1dbc75b8a
+SHA256: f000bfa53aebf700f3e87c29bb47e3e689a64b735f8d5d7c9c7c414990b0a7a6
+Section: MonoRom
+Description: fluid v2 from Lively wallpaper on the iOS 14-16 lock screen (Rootful & Rootless).
+Author: MonoRom
+Name: FluidV2
 
 Package: com.monorom.radialring
 Version: 1.0.0

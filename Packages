@@ -730,6 +730,44 @@ Description: Spin wheel and other icon effects when you close an app. 12 styles.
 Author: MonoRom26
 Name: CloseWheel
 
+Package: com.monorom.closewheel
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: MonoRom26
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.monorom.radialring
+Replaces: com.monorom.radialring
+Provides: com.monorom.radialring
+Filename: ./debs/monoRom/com.monorom.closewheel_1.2.0_iphoneos-arm.deb
+Size: 26098
+MD5sum: bb26883732e189165c03075ed70bb051
+SHA1: 167637fd3fef7944d4fba2f050cddaaf7eb2bf79
+SHA256: 536d6e8ae1fd62e639cb2be8dba701ceb78adb3e7c51e1107ffe9172e0a60794
+Section: MonoRom
+Description: Spin wheel and other icon effects when you close an app. 12 styles.
+Author: MonoRom26
+Name: CloseWheel
+
+Package: com.monorom.closewheel
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: MonoRom26
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.monorom.radialring
+Replaces: com.monorom.radialring
+Provides: com.monorom.radialring
+Filename: ./debs/monoRom/com.monorom.closewheel_1.2.0_iphoneos-arm64.deb
+Size: 26172
+MD5sum: db08775147afd2dd23c72bb9663f20f6
+SHA1: 0a5c395207b7dfef73feaf6206c596e21aaabdb5
+SHA256: d986521e626c34931ace373096ff0c7989e4fc5185e846a634e2edfe09903525
+Section: MonoRom
+Description: Spin wheel and other icon effects when you close an app. 12 styles.
+Author: MonoRom26
+Name: CloseWheel
+
 Package: com.monorom.fluidv2
 Version: 2.0.0
 Architecture: iphoneos-arm
